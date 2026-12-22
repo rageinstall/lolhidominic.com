@@ -13,7 +13,7 @@ export default function Footer() {
               <span className="text-ink">lolhi</span><span className="text-blue">dominic</span>
             </Link>
             <p className="mt-4 max-w-[28ch] font-serif italic text-lg leading-snug text-ink-muted">
-              Creator, storyteller, and brand builder making things that make people feel less alone.
+              Creator and storyteller making things that make people feel less alone.
             </p>
             <p className="mt-5 font-mono text-xs uppercase tracking-label text-ink-faint">{site.org}</p>
           </div>

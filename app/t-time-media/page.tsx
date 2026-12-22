@@ -4,13 +4,13 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "T-Time Media",
-  description: "T-Time Media LLC is the creative studio behind Dominic Pérignon, focused on storytelling, video, experiences, and brand building.",
+  description: "T-Time Media LLC is the creative studio behind Dominic Pérignon, focused on storytelling, video, experiences, and brand partnerships.",
   alternates: { canonical: "/t-time-media" },
 };
 
 const services = [
   { number: "01", title: "Video & Content", text: "Short-form, UGC, social storytelling, and creative concepts built to earn attention rather than interrupt it." },
-  { number: "02", title: "Brand Building", text: "Ideas, positioning, creative direction, and content systems for brands that want a point of view." },
+  { number: "02", title: "Brand Partnerships", text: "Sponsored videos and campaigns for brands that want a real point of view." },
   { number: "03", title: "Experiences", text: "Community-driven activations and moments that give people something worth remembering and sharing." },
 ];
 

@@ -15,6 +15,7 @@ const staticRoutes = [
   "/work/fossil-made-for-this",
   "/work/poizon",
   "/work/portland-pride",
+  "/work/threadbeast",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

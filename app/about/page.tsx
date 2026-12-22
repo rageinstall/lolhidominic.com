@@ -4,10 +4,10 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "The story behind Dominic Pérignon — creator, storyteller, and brand builder based in Los Angeles.",
+  description: "The story behind Dominic Pérignon, creator and storyteller based in Los Angeles.",
   openGraph: {
     title: `About | ${site.shortName}`,
-    description: "The story behind Dominic Pérignon — creator, storyteller, and brand builder.",
+    description: "The story behind Dominic Pérignon, creator and storyteller.",
     url: `${site.url}/about`,
     type: "profile",
   },
@@ -64,7 +64,7 @@ export default function AboutPage() {
 
       <section className="bg-blue px-6 py-16 text-bg md:px-8 md:py-24">
         <div className="mx-auto flex max-w-[1320px] flex-col justify-between gap-8 md:flex-row md:items-end">
-          <div><p className="mb-3 font-mono text-[11px] font-bold uppercase tracking-[0.24em]">Today</p><h2 className="max-w-3xl font-display text-4xl font-black leading-none md:text-6xl">Creator. Storyteller. Brand builder.</h2></div>
+          <div><p className="mb-3 font-mono text-[11px] font-bold uppercase tracking-[0.24em]">Today</p><h2 className="max-w-3xl font-display text-4xl font-black leading-none md:text-6xl">Creator. Storyteller.</h2></div>
           <Link href="/work-with-me" className="rounded-full bg-bg px-6 py-3 text-sm font-bold text-ink transition hover:bg-white hover:text-bg">See the work →</Link>
         </div>
       </section>

@@ -6,9 +6,9 @@ export const site = {
   domain: "lolhidominic.com",
   url: "https://lolhidominic.com",
   org: "T-Time Media LLC",
-  tagline: "Creator, storyteller, and brand builder.",
+  tagline: "Creator and storyteller.",
   description:
-    "Dominic Pérignon is a Los Angeles-based creator, storyteller, and brand builder making videos, building brands, and telling stories that make people feel less alone.",
+    "Dominic Pérignon is a Los Angeles-based creator and storyteller making videos and telling stories that make people feel less alone.",
   email: "info@lolhidominic.com",
 };
 

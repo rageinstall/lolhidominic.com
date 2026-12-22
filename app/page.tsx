@@ -3,9 +3,9 @@ import Link from "next/link";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Creator · Storyteller · Brand Builder",
+  title: "Creator · Storyteller · Los Angeles",
   description: site.description,
-  openGraph: { title: `${site.name} — Creator · Storyteller · Brand Builder`, description: site.description, url: site.url, type: "website" },
+  openGraph: { title: `${site.name}: Creator · Storyteller · Los Angeles`, description: site.description, url: site.url, type: "website" },
   alternates: { canonical: "/" },
 };
 
@@ -28,17 +28,17 @@ export default function HomePage() {
       <section className="mx-auto max-w-[1440px] px-5 pb-16 pt-14 md:px-10 md:pb-24 md:pt-20">
         <div className="grid gap-10 lg:grid-cols-[1.15fr_.85fr] lg:items-end">
           <div>
-            <p className="eyebrow mb-6">Creator · Storyteller · Brand Builder</p>
+            <p className="eyebrow mb-6">Creator · Storyteller · Los Angeles</p>
             <h1 className="max-w-6xl font-display text-[clamp(5rem,14vw,12rem)] font-black leading-[.76] tracking-[-.075em]">hi, i’m<br /><span className="text-blue">dominic.</span></h1>
           </div>
           <div className="max-w-xl pb-2 lg:pb-4">
-            <p className="text-xl leading-relaxed md:text-2xl">I make videos, build brands, and tell stories that make people feel less alone.</p>
+            <p className="text-xl leading-relaxed md:text-2xl">I make videos and tell stories that make people feel less alone.</p>
             <div className="mt-8 flex flex-wrap gap-3"><Link href="/contact" className="btn-primary">Work with me ↗</Link><Link href="/about" className="btn-ghost">My story</Link></div>
           </div>
         </div>
       </section>
 
-      <div className="marquee"><div className="marquee-track">{[1,2].map((copy) => <div className="flex" key={copy}><span className="marquee-item">video</span><span className="marquee-item">storytelling</span><span className="marquee-item">transmasculine representation</span><span className="marquee-item">brand building</span><span className="marquee-item">community</span><span className="marquee-item">los angeles</span></div>)}</div></div>
+      <div className="marquee"><div className="marquee-track">{[1,2].map((copy) => <div className="flex" key={copy}><span className="marquee-item">video</span><span className="marquee-item">storytelling</span><span className="marquee-item">transmasculine representation</span><span className="marquee-item">brand partnerships</span><span className="marquee-item">community</span><span className="marquee-item">los angeles</span></div>)}</div></div>
 
       <section className="mx-auto max-w-[1440px] px-5 py-20 md:px-10 md:py-28">
         <div className="grid gap-10 lg:grid-cols-[.7fr_1.3fr]">
@@ -54,7 +54,7 @@ export default function HomePage() {
         <div className="grid gap-5 lg:grid-cols-3">{featured.map((item, i) => <Link href={item.href as any} key={item.title} className={`work-card ${item.tone} ${i === 1 ? "lg:mt-16" : i === 2 ? "lg:mt-8" : ""} p-7 md:p-9`}><div className="flex items-start justify-between gap-4"><span className="text-[10px] font-extrabold uppercase tracking-[.16em] opacity-70">{item.type}</span><span className="arrow text-2xl">↗</span></div><div className="mt-28 md:mt-40"><h3 className="font-display text-3xl font-black leading-[.95] md:text-4xl">{item.title}</h3><p className="mt-4 max-w-md text-sm leading-relaxed opacity-80">{item.body}</p></div></Link>)}</div>
       </section>
 
-      <section className="bg-red px-5 py-20 md:px-10 md:py-28"><div className="mx-auto max-w-[1440px]"><p className="mb-5 text-[10px] font-extrabold uppercase tracking-[.16em]">03 · The bigger picture</p><div className="grid gap-10 lg:grid-cols-[1.25fr_.75fr] lg:items-end"><h2 className="font-display text-5xl font-black leading-[.86] tracking-[-.06em] md:text-8xl">I want trans men to see themselves — and share more of our own stories.</h2><div><p className="text-lg leading-relaxed">Transmasculine people are rarely at the forefront of media productions. I’m interested in closing that gap through videos, collaborations, experiences, and brands that make people feel included and powerful.</p><Link href="/t-time-media" className="btn-ghost mt-8 bg-bg">See T-Time Media →</Link></div></div></div></section>
+      <section className="bg-red px-5 py-20 md:px-10 md:py-28"><div className="mx-auto max-w-[1440px]"><p className="mb-5 text-[10px] font-extrabold uppercase tracking-[.16em]">03 · The bigger picture</p><div className="grid gap-10 lg:grid-cols-[1.25fr_.75fr] lg:items-end"><h2 className="font-display text-5xl font-black leading-[.86] tracking-[-.06em] md:text-8xl">I want trans men to see themselves — and share more of our own stories.</h2><div><p className="text-lg leading-relaxed">Transmasculine people are rarely at the forefront of media productions. I’m interested in closing that gap through videos, collaborations, and experiences that make people feel included and powerful.</p><Link href="/t-time-media" className="btn-ghost mt-8 bg-bg">See T-Time Media →</Link></div></div></div></section>
 
       <section className="mx-auto max-w-[1440px] px-5 py-20 md:px-10 md:py-28"><div className="card grid gap-8 bg-pink p-8 md:grid-cols-[1fr_auto] md:items-end md:p-12"><div><p className="eyebrow mb-5 text-ink">Have an idea?</p><h2 className="max-w-4xl font-display text-5xl font-black leading-[.9] md:text-7xl">Let’s make people feel something.</h2></div><Link href="/contact" className="btn-primary bg-ink">Start a conversation ↗</Link></div></section>
     </div>
