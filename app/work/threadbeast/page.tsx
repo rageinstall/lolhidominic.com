@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import PostLink from "@/components/PostLink";
 import { site } from "@/lib/site";
 
 const description = "Unboxings, fits, and a trip to the warehouse. My work with ThreadBeast from 2022 to 2025.";
@@ -18,7 +19,7 @@ const reels = [
   { date: "December 2024", title: "The new style profile", body: "They made the boxes more personal, so I showed people how it works.", stats: "43.6K views · 1K likes", src: "/images/work/threadbeast-style-profile.jpg", alt: "Dominic holding a mint green ThreadBeast box in front of his face", href: "https://www.instagram.com/reel/DEOfrY0JCeu/" },
 ];
 
-const numbers = [["186K+", "views across four reels"], ["64.3K", "views on my first box"], ["4.7K", "likes across the same four reels"], ["2022–25", "from my first box to the latest post"]];
+const numbers = [["186K+", "views across four reels"], ["64.3K", "views on my first box", "https://www.instagram.com/reel/Ce1vQcgFMPS/"], ["4.7K", "likes across the same four reels"], ["2022–25", "from my first box to the latest post"]];
 
 export default function ThreadBeastPage() {
   return (
@@ -65,7 +66,7 @@ export default function ThreadBeastPage() {
       <section className="mx-auto max-w-[1320px] px-6 py-20 md:px-8 md:py-28">
         <p className="eyebrow mb-8">The numbers</p>
         <div className="grid gap-px overflow-hidden rounded-2xl border border-black/10 bg-black/10 md:grid-cols-2">
-          {numbers.map(([value, label]) => <div key={value} className="bg-bg p-8 md:p-10"><p className="font-display text-5xl font-black tracking-tight md:text-7xl">{value}</p><p className="mt-3 max-w-md text-sm uppercase tracking-[0.12em] text-ink-faint">{label}</p></div>)}
+          {numbers.map(([value, label, href]) => <PostLink key={value} href={href} label="Watch the reel" className="bg-bg p-8 md:p-10"><p className="font-display text-5xl font-black tracking-tight md:text-7xl">{value}</p><p className="mt-3 max-w-md text-sm uppercase tracking-[0.12em] text-ink-faint">{label}</p></PostLink>)}
         </div>
         <p className="mt-6 max-w-2xl text-sm leading-relaxed text-ink-faint">Instagram only. Four reels, June 2022 to February 2025.</p>
       </section>
