@@ -28,6 +28,8 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li><Link href="/links" className="font-sans text-sm text-ink-muted transition-colors hover:text-blue">All my links</Link></li>
+              <li><a href="https://www.ttimemedia.org" className="font-sans text-sm text-ink-muted transition-colors hover:text-blue">T-Time Media</a></li>
             </ul>
           </nav>
 

@@ -33,7 +33,7 @@ export default function NavBar() {
           lolhi<span className="text-blue">dominic</span>
         </Link>
 
-        <ul className="hidden flex-1 items-center justify-center gap-7 md:flex">
+        <ul className="hidden flex-1 items-center justify-center gap-7 lg:flex">
           {navLinks.map((link) => (
             <li key={link.href}>
               <Link
@@ -47,11 +47,11 @@ export default function NavBar() {
           ))}
         </ul>
 
-        <Link href="/contact" className="hidden shrink-0 rounded-full border-[1.5px] border-ink bg-pink px-5 py-2.5 font-sans text-[0.8rem] font-bold text-ink transition hover:-translate-y-0.5 hover:bg-lime md:block">
+        <Link href="/contact" className="hidden shrink-0 rounded-full border-[1.5px] border-ink bg-pink px-5 py-2.5 font-sans text-[0.8rem] font-bold text-ink transition hover:-translate-y-0.5 hover:bg-lime lg:block">
           Work With Me ↗
         </Link>
 
-        <button type="button" onClick={() => setOpen((v) => !v)} aria-expanded={open} aria-controls="mobile-menu" aria-label={open ? "Close menu" : "Open menu"} className="ml-auto flex h-11 w-11 items-center justify-center rounded-full border-[1.5px] border-ink bg-lime text-ink md:hidden">
+        <button type="button" onClick={() => setOpen((v) => !v)} aria-expanded={open} aria-controls="mobile-menu" aria-label={open ? "Close menu" : "Open menu"} className="ml-auto flex h-11 w-11 items-center justify-center rounded-full border-[1.5px] border-ink bg-lime text-ink lg:hidden">
           <span className="relative block h-[16px] w-5" aria-hidden="true">
             <span className={`absolute left-0 top-0 h-0.5 w-5 rounded-full bg-ink transition-transform duration-300 ${open ? "translate-y-2 rotate-45" : ""}`} />
             <span className={`absolute left-0 top-2 h-0.5 w-5 rounded-full bg-ink transition-opacity duration-200 ${open ? "opacity-0" : ""}`} />
@@ -60,7 +60,7 @@ export default function NavBar() {
         </button>
       </nav>
 
-      <div id="mobile-menu" className={`border-t border-black/15 bg-bg md:hidden ${open ? "block" : "hidden"}`}>
+      <div id="mobile-menu" className={`border-t border-black/15 bg-bg lg:hidden ${open ? "block" : "hidden"}`}>
         <ul className="mx-auto flex max-w-[1380px] flex-col gap-1 px-5 py-7">
           {navLinks.map((link) => (
             <li key={link.href}>

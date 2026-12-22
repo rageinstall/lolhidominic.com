@@ -35,7 +35,7 @@ export default function AboutPage() {
           <p className="font-serif text-3xl italic leading-relaxed text-ink-soft">I wanted to meet people like me, have more positive conversations, and build a life that felt genuinely happy.</p>
         </div>
         <div className="max-w-3xl space-y-6 text-lg leading-relaxed text-ink-muted">
-          <p>I started creating because I couldn’t see myself anywhere in the world. I wanted to make the kind of work I needed to see — work that made room for people who often felt like they were watching from the outside.</p>
+          <p>I started creating because I couldn’t see myself anywhere in the world. I wanted to make the kind of work I needed to see, work that made room for people who often felt like they were watching from the outside.</p>
           <p>At first, that looked like fashion-forward videos, favorite music, and editing styles I couldn’t stop experimenting with. I liked making things. More importantly, I liked what happened when somebody watched them and felt understood.</p>
           <p>In November 2024, I moved to Los Angeles and decided to take creativity seriously. The city gave me room to grow, and the support that followed showed me that there was something worth building here.</p>
           <p>I keep creating because I love telling stories, making videos, and making people feel something. Transmasculine people are still rarely at the forefront of media productions. I want to help close that gap by showing up, making things, and inviting other people into the conversation.</p>
