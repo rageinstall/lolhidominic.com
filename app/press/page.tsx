@@ -20,7 +20,7 @@ const coverageAreas = [
   {
     topic: "Media literacy & misinformation",
     detail:
-      "How stories get built, how they spread, and what reporters should actually ask about them. Regular breakdowns via @domfactcheck.",
+      "How stories get built, how they spread, and what reporters should actually ask about them.",
   },
   {
     topic: "Trans life and lived experience",
@@ -45,6 +45,13 @@ const coverageAreas = [
 ];
 
 const pressLinks = [
+  {
+    outlet: "The News Movement",
+    date: "December 2026",
+    title: "Trans and Non-Binary Creators Slate HBO\u2019s New Series",
+    detail: "Interviewed about HBO\u2019s Harry Potter series and why I won\u2019t be watching.",
+    href: "https://www.instagram.com/p/DhBgrOojfnL/",
+  },
   {
     outlet: "Feedspot",
     date: "December 2026",
