@@ -59,11 +59,11 @@ export default async function PostPage({ params }: Params) {
           &larr; All writing
         </Link>
         <p className="eyebrow mb-5 mt-8">{post.category}</p>
-        <h1 className="font-display text-display-lg font-black text-ink dark:text-paper text-balance">
+        <h1 className="font-display text-display-lg font-black text-ink text-balance">
           {post.title}
         </h1>
-        <div className="mt-6 flex flex-wrap items-center gap-3 text-sm text-ink/55 dark:text-paper/55">
-          <span className="font-display font-semibold text-ink dark:text-paper">{site.name}</span>
+        <div className="mt-6 flex flex-wrap items-center gap-3 text-sm text-ink/55">
+          <span className="font-display font-semibold text-ink">{site.name}</span>
           <span aria-hidden="true">&middot;</span>
           <time dateTime={post.date}>{formatDate(post.date)}</time>
           <span aria-hidden="true">&middot;</span>
@@ -73,7 +73,7 @@ export default async function PostPage({ params }: Params) {
 
       {/* Cover */}
       <div className="mx-auto max-w-5xl px-5 md:px-8">
-        <div className="relative aspect-[16/9] w-full overflow-hidden bg-paper-deep dark:bg-night-soft">
+        <div className="relative aspect-[16/9] w-full overflow-hidden bg-paper-deep">
           <Image
             src={post.cover}
             alt={post.coverAlt}
@@ -92,20 +92,20 @@ export default async function PostPage({ params }: Params) {
         </div>
 
         <div className="rule mt-16 pt-8">
-          <p className="font-serif text-xl italic leading-snug text-ink/80 dark:text-paper/80">
+          <p className="font-serif text-xl italic leading-snug text-ink/80">
             Written by Dominic. If this said something out loud you&rsquo;d been thinking quietly,
             that&rsquo;s the whole point.
           </p>
           <div className="mt-5 flex flex-wrap gap-3">
             <Link
               href="/about"
-              className="border border-ink/25 px-5 py-2.5 font-display text-sm font-semibold text-ink hover:border-ink dark:border-paper/25 dark:text-paper dark:hover:border-paper"
+              className="border border-ink/25 px-5 py-2.5 font-display text-sm font-semibold text-ink hover:border-ink"
             >
               More about me
             </Link>
             <a
               href="https://instagram.com/lolhidominic"
-              className="border border-ink/25 px-5 py-2.5 font-display text-sm font-semibold text-ink hover:border-ink dark:border-paper/25 dark:text-paper dark:hover:border-paper"
+              className="border border-ink/25 px-5 py-2.5 font-display text-sm font-semibold text-ink hover:border-ink"
             >
               Follow along
             </a>
@@ -115,7 +115,7 @@ export default async function PostPage({ params }: Params) {
 
       {/* Related */}
       {related.length > 0 ? (
-        <section className="border-t border-ink/10 dark:border-paper/10" aria-labelledby="related-heading">
+        <section className="border-t border-ink/10" aria-labelledby="related-heading">
           <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
             <h2 id="related-heading" className="eyebrow mb-10">
               More in {post.category}

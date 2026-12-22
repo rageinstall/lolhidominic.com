@@ -10,9 +10,9 @@ export const metadata: Metadata = {
 };
 
 const stats = [
-  ["175K+", "Instagram followers"],
+  ["174K", "Instagram followers"],
   ["100K+", "TikTok followers"],
-  ["54K", "Facebook followers"],
+  ["58K", "Facebook followers"],
   ["1.8K", "YouTube subscribers"],
 ];
 

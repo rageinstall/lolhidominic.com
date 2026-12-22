@@ -44,15 +44,39 @@ const coverageAreas = [
   },
 ];
 
+const pressLinks = [
+  {
+    outlet: "Feedspot",
+    date: "December 2026",
+    title: "Top Transgender Influencers in 2026",
+    detail: "Ranked #46 of 89.",
+    href: "https://influencers.feedspot.com/transgender_instagram_influencers/",
+  },
+  {
+    outlet: "Las Vegas PRIDE Magazine",
+    date: "November 2025",
+    title: "Redefining Visibility Through Travel, Storytelling, and Community",
+    detail: "A profile by Jake Naylor, from the 2025 Holiday Issue.",
+    href: "https://lasvegaspride.org/2025/11/04/dominic-perignon/",
+  },
+  {
+    outlet: "Spectrum South",
+    date: "September 2018",
+    title: "Transouthern Youth",
+    detail: "A profile by Megan Smith, from when I was 19 and living in Houston.",
+    href: "https://spectrumsoutharc.com/transouthern-youth-dominic-anthony-green/",
+  },
+];
+
 export default function PressPage() {
   return (
     <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
       <header className="max-w-3xl">
         <p className="eyebrow mb-4">Press &amp; media</p>
-        <h1 className="font-display text-display-lg font-black text-ink dark:text-paper text-balance">
+        <h1 className="font-display text-display-lg font-black text-ink text-balance">
           Book Dominic for commentary that cuts through the noise.
         </h1>
-        <p className="mt-6 max-w-prose text-lg leading-relaxed text-ink/70 dark:text-paper/70">
+        <p className="mt-6 max-w-prose text-lg leading-relaxed text-ink/70">
           Dominic is the creator behind LolHiDominic. He offers expert interviews, analysis, and
           booked commentary with a direct, grounded voice. The work is sourced, clear, and built
           for journalists, producers, and podcasters who need real perspective.
@@ -64,11 +88,11 @@ export default function PressPage() {
       {/* What he covers */}
       <section className="mt-14" aria-labelledby="coverage-heading">
         <h2 id="coverage-heading" className="eyebrow mb-8">Coverage areas</h2>
-        <div className="grid gap-px bg-ink/10 dark:bg-paper/10 md:grid-cols-2">
+        <div className="grid gap-px bg-ink/10 md:grid-cols-2">
           {coverageAreas.map((c) => (
-            <div key={c.topic} className="bg-paper p-6 dark:bg-night">
-              <h3 className="font-display text-lg font-extrabold text-ink dark:text-paper">{c.topic}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-ink/65 dark:text-paper/65">{c.detail}</p>
+            <div key={c.topic} className="bg-paper p-6">
+              <h3 className="font-display text-lg font-extrabold text-ink">{c.topic}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-ink/65">{c.detail}</p>
             </div>
           ))}
         </div>
@@ -76,25 +100,25 @@ export default function PressPage() {
 
       <div className="rule mt-14" />
 
-      {/* Notable coverage placeholder */}
       <section className="mt-14 grid gap-12 lg:grid-cols-2" aria-labelledby="coverage-past-heading">
         <div>
           <h2 id="coverage-past-heading" className="eyebrow mb-6">Appearances &amp; coverage</h2>
-          <div className="space-y-5 text-ink/80 dark:text-paper/80">
-            <p className="leading-relaxed">
-              Dominic has appeared in or been cited by outlets covering LGBTQ+ culture, digital media,
-              trans policy, and travel. He brings cultural context, not talking points, and is
-              practiced at making complicated media dynamics legible for general audiences.
-            </p>
-            <p className="leading-relaxed">
-              For a current appearances list or to request a press kit, use the contact form below.
-            </p>
-          </div>
+          <ul className="border-t border-ink/15">
+            {pressLinks.map((item) => (
+              <li key={item.href} className="border-b border-ink/15">
+                <a href={item.href} target="_blank" rel="noreferrer" className="group block py-6">
+                  <span className="block text-sm text-ink/70">{item.outlet} · {item.date}</span>
+                  <span className="mt-1 block font-display text-2xl font-extrabold leading-tight text-ink group-hover:text-blue">{item.title} ↗</span>
+                  <span className="mt-2 block leading-relaxed text-ink/70">{item.detail}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
 
         {/* Quick facts for bookers */}
-        <div className="space-y-0 border border-ink/15 dark:border-paper/15">
-          <div className="border-b border-ink/10 px-6 py-4 dark:border-paper/10">
+        <div className="space-y-0 border border-ink/15">
+          <div className="border-b border-ink/10 px-6 py-4">
             <p className="eyebrow text-xs">Quick facts</p>
           </div>
           {[
@@ -104,21 +128,21 @@ export default function PressPage() {
             ["Lead time", "Minimum 3 business days preferred"],
             ["Contact", site.email],
           ].map(([label, value]) => (
-            <div key={label} className="flex items-center justify-between border-b border-ink/10 px-6 py-3.5 last:border-0 dark:border-paper/10">
-              <span className="font-display text-sm font-semibold text-ink/60 dark:text-paper/60">{label}</span>
-              <span className="text-right font-display text-sm font-bold text-ink dark:text-paper">{value}</span>
+            <div key={label} className="flex items-center justify-between border-b border-ink/10 px-6 py-3.5 last:border-0">
+              <span className="font-display text-sm font-semibold text-ink/60">{label}</span>
+              <span className="text-right font-display text-sm font-bold text-ink">{value}</span>
             </div>
           ))}
         </div>
       </section>
 
       {/* CTA */}
-      <div className="mt-16 border border-ink/15 p-8 dark:border-paper/15 md:p-12">
+      <div className="mt-16 border border-ink/15 p-8 md:p-12">
         <p className="eyebrow mb-3">Book or inquire</p>
-        <h2 className="font-display text-3xl font-extrabold tracking-tight text-ink dark:text-paper">
+        <h2 className="font-display text-3xl font-extrabold tracking-tight text-ink">
           Send me the details.
         </h2>
-        <p className="mt-4 max-w-prose text-ink/70 dark:text-paper/70">
+        <p className="mt-4 max-w-prose text-ink/70">
           Tell me what you&rsquo;re working on, your outlet, and your timeline. I read press
           requests myself and respond to everything that fits.
         </p>
