@@ -27,6 +27,7 @@ const partnerships = [
   { title: "Portland Pride 2024", type: "Destination campaign", body: "A Pride trip turned into a city story about queer community, local culture, and lived experience.", href: "/work/portland-pride" },
   { title: "POIZON", type: "Brand campaign", body: "Fashion, sneaker, and giveaway content built around personal style and audience participation.", href: "/work/poizon" },
   { title: "ThreadBeast", type: "Brand partnership · 2022 → 2025", body: "Unboxings, fits, and a trip to their warehouse. Streetwear on me, not a mannequin.", href: "/work/threadbeast" },
+  { title: "Nurx", type: "Paid blog feature · 2021", body: "A first-person piece on their blog: what your trans friend wishes you knew.", href: "https://www.nurx.com/blog/what-your-trans-friend-wishes-you-knew/", external: true, cta: "Read it on Nurx" },
 ];
 
 export default function WorkWithMePage() {
@@ -74,7 +75,7 @@ export default function WorkWithMePage() {
             <h2 className="font-display text-5xl font-black tracking-[-.055em] md:text-8xl">Brand partnerships.</h2>
             <p className="mt-6 max-w-3xl text-lg leading-relaxed text-ink-muted">Campaigns, destinations, organizations, and collaborations. These are external partnerships, separate from the platforms I own.</p>
             <div className="mt-12 grid gap-4">
-              {partnerships.map((item) => <Link key={item.title} href={item.href as any} className={`work-card group block p-7 md:p-9 ${item.featured ? "bg-pink" : ""}`}><div className="flex items-start justify-between gap-6"><span className="text-[10px] font-extrabold uppercase tracking-[.16em] opacity-65">{item.type}</span><span className="arrow text-2xl">↗</span></div><div className="mt-16 md:flex md:items-end md:justify-between md:gap-10"><h3 className="max-w-2xl font-display text-3xl font-black leading-[.94] md:text-5xl">{item.title}</h3><p className="mt-4 max-w-lg text-sm leading-relaxed opacity-75 md:mt-0">{item.body}</p></div><span className="mt-8 inline-block text-sm font-bold">View case study →</span></Link>)}
+              {partnerships.map((item) => <Link key={item.title} href={item.href as any} {...(item.external ? { target: "_blank", rel: "noreferrer" } : {})} className={`work-card group block p-7 md:p-9 ${item.featured ? "bg-pink" : ""}`}><div className="flex items-start justify-between gap-6"><span className="text-[10px] font-extrabold uppercase tracking-[.16em] opacity-65">{item.type}</span><span className="arrow text-2xl">↗</span></div><div className="mt-16 md:flex md:items-end md:justify-between md:gap-10"><h3 className="max-w-2xl font-display text-3xl font-black leading-[.94] md:text-5xl">{item.title}</h3><p className="mt-4 max-w-lg text-sm leading-relaxed opacity-75 md:mt-0">{item.body}</p></div><span className="mt-8 inline-block text-sm font-bold">{item.cta ?? "View case study"} →</span></Link>)}
             </div>
           </div>
         </div>
