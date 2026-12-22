@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { site } from "@/lib/site";
+import { site, socials } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Work",
@@ -17,8 +17,13 @@ const studioServices = [
 ];
 
 const platforms = [
-  { title: "LolHiDominic", type: "Creator platform", body: "My personal media platform: video, culture, travel, trans life, humor, and stories that matter.", href: "https://instagram.com/lolhidominic", external: true },
   { title: "T-Time Media", type: "My company", body: "Original series, apps, and production work. Home of T-Time Series, about trans men and transmasculine people.", href: "https://www.ttimemedia.org", external: true },
+];
+
+const channels = [
+  ...socials,
+  { label: "Twitch", href: "https://www.twitch.tv/lolhidominic" },
+  { label: "Snapchat", href: "https://snapchat.com/t/DaGedjjf" },
 ];
 
 const partnerships = [
@@ -63,6 +68,14 @@ export default function WorkWithMePage() {
             <div><h2 className="font-display text-5xl font-black tracking-[-.055em] md:text-8xl">My platforms.</h2><p className="mt-6 max-w-3xl text-lg leading-relaxed text-white">These are mine. They belong to the T-Time Media ecosystem and should never be confused with the brands I collaborate with.</p></div>
           </div>
           <div className="mt-14 grid gap-4 md:grid-cols-2">
+            <div className="work-card rounded-[20px] p-7 text-ink md:p-9">
+              <span className="text-[10px] font-extrabold uppercase tracking-[.16em] text-blue">Creator platforms</span>
+              <h3 className="mt-12 font-display text-3xl font-black tracking-[-.04em] md:text-4xl">LolHiDominic</h3>
+              <p className="mt-4 max-w-xl text-sm leading-relaxed text-ink-muted">Video, culture, travel, trans life, humor, and stories that matter. Pick where you want to watch.</p>
+              <ul className="mt-7 flex flex-wrap gap-2">
+                {channels.map((c) => <li key={c.label}><a href={c.href} target="_blank" rel="noreferrer" className="inline-block rounded-full border-[1.5px] border-ink px-4 py-2.5 text-sm font-bold text-ink transition-colors hover:bg-pink">{c.label} ↗</a></li>)}
+              </ul>
+            </div>
             {platforms.map((item) => <Project key={item.title} {...item} />)}
           </div>
         </div>
