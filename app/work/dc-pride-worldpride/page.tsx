@@ -66,9 +66,10 @@ export default function DcPrideWorldPridePage() {
             {stats2024.map(([value, label, detail, href]) => <Metric key={detail} href={href} value={value} label={label} detail={detail} />)}
           </div>
           <div className="mt-10 grid gap-6 md:grid-cols-2">
-            <StoryCard href={`${ig}/reel/C8IbvojSFCs/`} title="“hi my name is anxiety. (:”" body="Pride can be the best day of your year and still make you nervous. I said that part out loud." />
-            <StoryCard href={`${ig}/reel/C8sSItwyumZ/`} title="Me and my best friend" body="Our first Capital Pride together. Grateful for the memories and the friends we made." />
+            <StoryCard href={`${ig}/reel/C8IbvojSFCs/`} image="/images/work/dc-anxiety.jpg" imageAlt="Dominic and his best friend laughing in the crowd at a Pride concert" title="“hi my name is anxiety. (:”" body="Pride can be the best day of your year and still make you nervous. I said that part out loud." />
+            <StoryCard href={`${ig}/reel/C8sSItwyumZ/`} image="/images/work/dc-first-pride.jpg" imageAlt="Dominic holding a trans flag next to his best friend" title="Me and my best friend" body="Our first Capital Pride together. Grateful for the memories and the friends we made." />
           </div>
+          <p className="mt-6 text-sm text-ink-faint">2024 photos by @ksubsara.</p>
         </div>
       </section>
 
@@ -87,8 +88,8 @@ export default function DcPrideWorldPridePage() {
         <p className="mt-6 text-sm text-ink-faint">Instagram only. April to June 2025.</p>
 
         <div className="mt-10 grid gap-6 md:grid-cols-2">
-          <StoryCard href={`${ig}/p/DKr8Uo6xsIo/`} title="I brought my ma’s" body="The most viewed post of the whole trip. Not a headliner. Not a float. My moms." />
-          <StoryCard href={`${ig}/p/DKdBSxHzsz3/`} title="The game plan" body="Dates, events, and where to find me, posted the day before I landed. 44.3K views and 197 shares." />
+          <StoryCard href={`${ig}/p/DKr8Uo6xsIo/`} image="/images/work/dc-moms.jpg" imageAlt="Dominic walking through WorldPride with his moms, the Capitol behind them" title="I brought my ma’s" body="The most viewed post of the whole trip. Not a headliner. Not a float. My moms." />
+          <StoryCard href={`${ig}/p/DKdBSxHzsz3/`} image="/images/work/dc-game-plan.jpg" imageAlt="World Pride 2025, DC is the moment, cover with Dominic walking in the parade" title="The game plan" body="Dates, events, and where to find me, posted the day before I landed. 44.3K views and 197 shares." />
         </div>
         <p className="mt-10 max-w-3xl text-lg leading-relaxed text-ink-muted">More from WorldPride: {more.map(([label, href], i) => <span key={href}>{i > 0 ? " · " : ""}<a href={href} target="_blank" rel="noreferrer" className="font-bold text-blue hover:underline">{label}</a></span>)}</p>
       </section>
@@ -115,6 +116,6 @@ function Metric({ value, label, detail, href }: { value: string; label: string; 
   return <PostLink href={href} className="bg-bg p-7 md:p-8"><p className="font-display text-4xl font-black md:text-5xl">{value}</p><p className="mt-2 font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-blue">{label}</p><p className="mt-4 text-sm leading-relaxed text-ink-muted">{detail}</p></PostLink>;
 }
 
-function StoryCard({ title, body, href }: { title: string; body: string; href?: string }) {
-  return <PostLink href={href} className="border border-black/10 bg-bg p-7 md:p-8"><h3 className="font-display text-2xl font-black">{title}</h3><p className="mt-4 leading-relaxed text-ink-muted">{body}</p></PostLink>;
+function StoryCard({ title, body, href, image, imageAlt }: { title: string; body: string; href?: string; image?: string; imageAlt?: string }) {
+  return <PostLink href={href} image={image} imageAlt={imageAlt} className="border border-black/10 bg-bg p-7 md:p-8"><h3 className="font-display text-2xl font-black">{title}</h3><p className="mt-4 leading-relaxed text-ink-muted">{body}</p></PostLink>;
 }

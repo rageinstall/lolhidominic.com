@@ -39,6 +39,7 @@ export default function FossilMadeForThisPage() {
           <div className="max-w-3xl space-y-6 text-lg leading-relaxed text-ink-muted">
             <p>This was a T-Time Media production for Fossil’s #MadeForThis campaign. I shared a piece of my heart in it.</p>
             <p>You see me at a table with my laptop, driving, setting up a camera, talking with a friend, and editing late at night. Warm rooms, dark blue nights, and the watch right there with me the whole time.</p>
+            <PostLink href={film} label="Watch the film" image="/images/work/fossil-film.jpg" imageAlt="Title card from the Fossil Made For This film" className="!mt-10 max-w-[360px]"><span className="block font-display text-2xl font-black text-ink">Made For This</span></PostLink>
           </div>
         </div>
       </section>
