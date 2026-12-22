@@ -22,6 +22,7 @@ export const navLinks: NavLink[] = [
   { label: "About", href: "/about" },
   { label: "Work", href: "/work-with-me" },
   { label: "T-Time Media", href: "/t-time-media" },
+  { label: "Press", href: "/press" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -29,14 +30,14 @@ export const externalLinks: NavLink[] = [
   { label: "Instagram", href: "https://instagram.com/lolhidominic", external: true },
   { label: "TikTok", href: "https://tiktok.com/@lolhidominic", external: true },
   { label: "YouTube", href: "https://youtube.com/@lolhidominic", external: true },
-  { label: "Facebook", href: "https://facebook.com/dominicsview", external: true },
+  { label: "Facebook", href: "https://facebook.com/lolhiidominic", external: true },
 ];
 
 export const socials = [
   { label: "Instagram", handle: "@lolhidominic", href: "https://instagram.com/lolhidominic" },
   { label: "TikTok", handle: "@lolhidominic", href: "https://tiktok.com/@lolhidominic" },
   { label: "YouTube", handle: "@lolhidominic", href: "https://youtube.com/@lolhidominic" },
-  { label: "Facebook", handle: "@dominicsview", href: "https://facebook.com/dominicsview" },
+  { label: "Facebook", handle: "@lolhiidominic", href: "https://facebook.com/lolhiidominic" },
 ];
 
 export const categories = [
