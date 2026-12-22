@@ -28,8 +28,8 @@ const config: Config = {
         rule: "#D8D3C8",
         hairline: "#D8D3C8",
         "ink-soft": "#4F4D48",
-        "ink-muted": "#77736B",
-        "ink-faint": "#99948A",
+        "ink-muted": "#5A564F",
+        "ink-faint": "#6B665D",
         blue: "#1479FF",
         pink: "#F2A7BD",
         red: "#E94B35",
@@ -37,6 +37,7 @@ const config: Config = {
       fontFamily: {
         display: ["var(--font-display)", "Georgia", "serif"],
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],
+        mono: ["var(--font-sans)", "system-ui", "sans-serif"],
         serif: ["var(--font-display)", "Georgia", "serif"],
       },
       fontSize: {

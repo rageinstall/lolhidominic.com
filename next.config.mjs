@@ -4,6 +4,12 @@ const nextConfig = {
     formats: ["image/avif", "image/webp"],
   },
   typedRoutes: true,
+  async redirects() {
+    return [
+      { source: "/t-time-media", destination: "https://www.ttimemedia.org", permanent: false },
+      { source: "/portfolio", destination: "/photography", permanent: false },
+    ];
+  },
 };
 
 export default nextConfig;

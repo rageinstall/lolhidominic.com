@@ -6,9 +6,9 @@ export const site = {
   domain: "lolhidominic.com",
   url: "https://lolhidominic.com",
   org: "T-Time Media LLC",
-  tagline: "Creator, storyteller, and brand builder.",
+  tagline: "Creator and storyteller.",
   description:
-    "Dominic Pérignon is a Los Angeles-based creator, storyteller, and brand builder making videos, building brands, and telling stories that make people feel less alone.",
+    "Dominic Pérignon is a Los Angeles-based creator and storyteller making videos and telling stories that make people feel less alone.",
   email: "info@lolhidominic.com",
 };
 
@@ -21,7 +21,10 @@ export type NavLink = {
 export const navLinks: NavLink[] = [
   { label: "About", href: "/about" },
   { label: "Work", href: "/work-with-me" },
-  { label: "T-Time Media", href: "/t-time-media" },
+  { label: "UGC", href: "/ugc" },
+  { label: "Photography", href: "/photography" },
+  { label: "Blog", href: "/blog" },
+  { label: "Press", href: "/press" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -29,14 +32,14 @@ export const externalLinks: NavLink[] = [
   { label: "Instagram", href: "https://instagram.com/lolhidominic", external: true },
   { label: "TikTok", href: "https://tiktok.com/@lolhidominic", external: true },
   { label: "YouTube", href: "https://youtube.com/@lolhidominic", external: true },
-  { label: "Facebook", href: "https://facebook.com/dominicsview", external: true },
+  { label: "Facebook", href: "https://facebook.com/lolhiidominic", external: true },
 ];
 
 export const socials = [
   { label: "Instagram", handle: "@lolhidominic", href: "https://instagram.com/lolhidominic" },
   { label: "TikTok", handle: "@lolhidominic", href: "https://tiktok.com/@lolhidominic" },
   { label: "YouTube", handle: "@lolhidominic", href: "https://youtube.com/@lolhidominic" },
-  { label: "Facebook", handle: "@dominicsview", href: "https://facebook.com/dominicsview" },
+  { label: "Facebook", handle: "@lolhiidominic", href: "https://facebook.com/lolhiidominic" },
 ];
 
 export const categories = [

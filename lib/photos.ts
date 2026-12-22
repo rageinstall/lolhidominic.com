@@ -1,0 +1,63 @@
+export type Photo = { src: string; alt: string; w: number; h: number };
+
+export const hotels: Photo[] = [
+  { src: "/images/portfolio/hotel-bathtub.jpg", alt: "Freestanding bathtub in front of floor-to-ceiling windows", w: 1200, h: 1600 },
+  { src: "/images/portfolio/property-06443.jpg", alt: "Property grounds and interior details", w: 1067, h: 1600 },
+  { src: "/images/portfolio/property-06432.jpg", alt: "Property grounds and interior details", w: 1021, h: 1600 },
+  { src: "/images/portfolio/hotel-lounge.jpg", alt: "Hotel lounge with cane chairs and violins on the wall", w: 1200, h: 1600 },
+  { src: "/images/portfolio/hotel-entrance.jpg", alt: "Hotel Fontenot entrance with gold lettering", w: 1129, h: 1600 },
+  { src: "/images/portfolio/hotel-pool.jpg", alt: "Rooftop pool with lounge chairs", w: 1067, h: 1600 },
+  { src: "/images/portfolio/hotel-tower.jpg", alt: "Hotel tower and entrance seen from the street", w: 1067, h: 1600 },
+  { src: "/images/portfolio/hotel-coffee.jpg", alt: "Hotel coffee bar with wood floors and pendant lights", w: 1200, h: 1600 },
+  { src: "/images/portfolio/hotel-terrace.jpg", alt: "Shaded terrace seating seen through bamboo leaves", w: 1067, h: 1600 },
+  { src: "/images/portfolio/hotel-bikes.jpg", alt: "Red guest bicycles parked indoors", w: 1200, h: 1600 },
+  { src: "/images/portfolio/property-06445.jpg", alt: "Property grounds and interior details", w: 1067, h: 1600 },
+  { src: "/images/portfolio/property-06439.jpg", alt: "Property grounds and interior details", w: 1067, h: 1600 },
+  { src: "/images/portfolio/property-06437.jpg", alt: "Property grounds and interior details", w: 1067, h: 1600 },
+  { src: "/images/portfolio/property-06435.jpg", alt: "Property grounds and interior details", w: 1067, h: 1600 },
+  { src: "/images/portfolio/property-06429.jpg", alt: "Property grounds and interior details", w: 1067, h: 1600 },
+  { src: "/images/portfolio/property-06427.jpg", alt: "Property grounds and interior details", w: 1067, h: 1600 },
+  { src: "/images/portfolio/property-06425.jpg", alt: "Property grounds and interior details", w: 1067, h: 1600 },
+  { src: "/images/portfolio/property-06424.jpg", alt: "Property grounds and interior details", w: 1067, h: 1600 },
+  { src: "/images/portfolio/property-06423.jpg", alt: "Property grounds and interior details", w: 1067, h: 1600 },
+  { src: "/images/portfolio/property-06421.jpg", alt: "Property grounds and interior details", w: 1067, h: 1600 },
+  { src: "/images/portfolio/property-06419.jpg", alt: "Property grounds and interior details", w: 1067, h: 1600 },
+  { src: "/images/portfolio/property-06412.jpg", alt: "Property grounds and interior details", w: 1067, h: 1600 },
+];
+
+export const food: Photo[] = [
+  { src: "/images/portfolio/drink-pink-cocktail.jpg", alt: "Pink cocktail with raspberries in a martini glass", w: 1200, h: 1600 },
+  { src: "/images/portfolio/bar-measure.jpg", alt: "Bartender measuring a pour behind the bar", w: 1280, h: 1600 },
+  { src: "/images/portfolio/food-burger.jpg", alt: "Burger with fries and a pickle on a patio table", w: 1200, h: 1600 },
+  { src: "/images/portfolio/bar-coupe.jpg", alt: "Cocktail being poured into a coupe glass", w: 1600, h: 1600 },
+  { src: "/images/portfolio/food-fried-chicken.jpg", alt: "Basket of fried chicken and fries", w: 1444, h: 1600 },
+  { src: "/images/portfolio/food-chicken-salad.jpg", alt: "Crispy chicken salad seen from above", w: 1580, h: 1600 },
+  { src: "/images/portfolio/bar-strain.jpg", alt: "Bartender straining a cocktail into a tall glass", w: 1067, h: 1600 },
+  { src: "/images/portfolio/drink-espresso-martini.jpg", alt: "Espresso martini on a patio table", w: 1391, h: 1546 },
+  { src: "/images/portfolio/food-spaghetti.jpg", alt: "Spaghetti with garlic bread beside a bar menu", w: 1573, h: 1600 },
+  { src: "/images/portfolio/bar-lantern.jpg", alt: "Fire lantern in an outdoor lounge at night", w: 1067, h: 1600 },
+  { src: "/images/portfolio/bar-menu.jpg", alt: "Hand holding a bar menu on a patio", w: 1200, h: 1600 },
+  { src: "/images/portfolio/drink-pickle-martini.jpg", alt: "Pickle martini on a patio table", w: 1200, h: 1600 },
+  { src: "/images/portfolio/bar-green-jersey.jpg", alt: "Bartender in a green jersey preparing a drink", w: 1067, h: 1600 },
+  { src: "/images/portfolio/bar-cocktails-and-can.jpg", alt: "Cocktails and a beer can on a bar top", w: 1600, h: 1588 },
+];
+
+export const events: Photo[] = [
+  { src: "/images/portfolio/night-07153.jpg", alt: "Performer in pink on the stairs", w: 1067, h: 1600 },
+  { src: "/images/portfolio/night-07394.jpg", alt: "Fan raising a hand during a match", w: 1067, h: 1600 },
+  { src: "/images/portfolio/night-07288.jpg", alt: "Mascot waving a flag outside a bar", w: 1067, h: 1600 },
+  { src: "/images/portfolio/night-07183.jpg", alt: "Performer singing above the crowd", w: 1067, h: 1600 },
+  { src: "/images/portfolio/night-07375.jpg", alt: "Fans watching the match on a screen", w: 1067, h: 1600 },
+  { src: "/images/portfolio/night-07512.jpg", alt: "Man in a cap and sunglasses under blue light", w: 1067, h: 1600 },
+  { src: "/images/portfolio/con-08334.jpg", alt: "Skeleton costume in the convention lobby", w: 1066, h: 1600 },
+  { src: "/images/portfolio/con-08343.jpg", alt: "Octopus sculpture on a custom computer", w: 1067, h: 1600 },
+  { src: "/images/portfolio/con-08345.jpg", alt: "Crystal warrior figure on a display table", w: 1066, h: 1600 },
+  { src: "/images/portfolio/con-08340.jpg", alt: "Custom orange computer on a show stand", w: 1066, h: 1600 },
+  { src: "/images/portfolio/con-08349.jpg", alt: "Signed comic art prints on a vendor table", w: 1066, h: 1600 },
+  { src: "/images/portfolio/art-eye.jpg", alt: "Large glowing eye sculpture", w: 900, h: 1600 },
+  { src: "/images/portfolio/art-creature.jpg", alt: "Creature in a blacklight forest", w: 900, h: 1600 },
+  { src: "/images/portfolio/art-pig.jpg", alt: "Pig head wall piece with beads", w: 900, h: 1600 },
+  { src: "/images/portfolio/art-stove.jpg", alt: "Miniature scene on a lit stove", w: 900, h: 1600 },
+  { src: "/images/portfolio/art-portrait.jpg", alt: "Portrait under blue light", w: 1600, h: 900 },
+];
+

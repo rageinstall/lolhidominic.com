@@ -18,17 +18,15 @@ const studioServices = [
 
 const platforms = [
   { title: "LolHiDominic", type: "Creator platform", body: "My personal media platform: video, culture, travel, trans life, humor, and stories that matter.", href: "https://instagram.com/lolhidominic", external: true },
-  { title: "Link With Pride", type: "Travel platform", body: "An LGBTQ+ travel platform built to help people make better-informed decisions about where they go.", href: "/link-with-pride" },
-  { title: "T-Time", type: "Community", body: "A transgender and allies community built around connection, education, kindness, privacy, and safety.", href: "/t-time-media" },
-  { title: "@dominicsview", type: "Media project", body: "A fact-checking and context-driven extension of my storytelling work.", href: "https://instagram.com/dominicsview", external: true },
+  { title: "T-Time Media", type: "My company", body: "Original series, apps, and production work. Home of T-Time Series, about trans men and transmasculine people.", href: "https://www.ttimemedia.org", external: true },
 ];
 
 const partnerships = [
   { title: "DC Pride → WorldPride DC", type: "Cultural campaign · 2024 → 2025", body: "Two years. One evolving story. A personal point of view carried from DC Pride into WorldPride.", href: "/work/dc-pride-worldpride", featured: true },
-  { title: "Fossil — Made For This", type: "Brand campaign", body: "A creator-led campaign built around identity, creativity, presence, and the question of what we are made for.", href: "/work/fossil-made-for-this" },
+  { title: "Fossil: Made For This", type: "Brand campaign", body: "A short film about my own story and one question: what are you made for?", href: "/work/fossil-made-for-this" },
   { title: "Portland Pride 2024", type: "Destination campaign", body: "A Pride trip turned into a city story about queer community, local culture, and lived experience.", href: "/work/portland-pride" },
   { title: "POIZON", type: "Brand campaign", body: "Fashion, sneaker, and giveaway content built around personal style and audience participation.", href: "/work/poizon" },
-  { title: "ThreadBeast", type: "Brand partnership", body: "A fashion creator partnership spanning multiple campaigns and years of content.", href: "/work/threadbeast" },
+  { title: "ThreadBeast", type: "Brand partnership · 2022 → 2025", body: "Unboxings, fits, and a trip to their warehouse. Streetwear on me, not a mannequin.", href: "/work/threadbeast" },
 ];
 
 export default function WorkWithMePage() {
@@ -60,11 +58,11 @@ export default function WorkWithMePage() {
       <section id="platforms" className="border-y border-black/15 bg-blue px-5 py-20 text-white md:px-10 md:py-28">
         <div className="mx-auto max-w-[1440px]">
           <div className="grid gap-8 lg:grid-cols-[.7fr_1.3fr]">
-            <div><p className="mb-4 text-[10px] font-extrabold uppercase tracking-[.16em] text-white/70">02 · Owned</p><div className="font-display text-[clamp(5rem,10vw,9rem)] font-black leading-[.75] tracking-[-.07em]">02</div></div>
-            <div><h2 className="font-display text-5xl font-black tracking-[-.055em] md:text-8xl">My platforms.</h2><p className="mt-6 max-w-3xl text-lg leading-relaxed text-white/80">These are mine. They belong to the T-Time Media ecosystem and should never be confused with the brands I collaborate with.</p></div>
+            <div><p className="mb-4 text-[10px] font-extrabold uppercase tracking-[.16em] text-white">02 · Owned</p><div className="font-display text-[clamp(5rem,10vw,9rem)] font-black leading-[.75] tracking-[-.07em]">02</div></div>
+            <div><h2 className="font-display text-5xl font-black tracking-[-.055em] md:text-8xl">My platforms.</h2><p className="mt-6 max-w-3xl text-lg leading-relaxed text-white">These are mine. They belong to the T-Time Media ecosystem and should never be confused with the brands I collaborate with.</p></div>
           </div>
           <div className="mt-14 grid gap-4 md:grid-cols-2">
-            {platforms.map((item) => <Project key={item.title} {...item} dark />)}
+            {platforms.map((item) => <Project key={item.title} {...item} />)}
           </div>
         </div>
       </section>
@@ -74,11 +72,18 @@ export default function WorkWithMePage() {
           <div><p className="eyebrow mb-4">03 · Collaborations</p><div className="section-number">03</div><p className="mt-5 max-w-xs text-sm font-bold uppercase tracking-[.08em] text-ink-muted">Work made with other people</p></div>
           <div>
             <h2 className="font-display text-5xl font-black tracking-[-.055em] md:text-8xl">Brand partnerships.</h2>
-            <p className="mt-6 max-w-3xl text-lg leading-relaxed text-ink-muted">Campaigns, destinations, organizations, and collaborations. These are external partnerships — separate from the platforms I own.</p>
+            <p className="mt-6 max-w-3xl text-lg leading-relaxed text-ink-muted">Campaigns, destinations, organizations, and collaborations. These are external partnerships, separate from the platforms I own.</p>
             <div className="mt-12 grid gap-4">
               {partnerships.map((item) => <Link key={item.title} href={item.href as any} className={`work-card group block p-7 md:p-9 ${item.featured ? "bg-pink" : ""}`}><div className="flex items-start justify-between gap-6"><span className="text-[10px] font-extrabold uppercase tracking-[.16em] opacity-65">{item.type}</span><span className="arrow text-2xl">↗</span></div><div className="mt-16 md:flex md:items-end md:justify-between md:gap-10"><h3 className="max-w-2xl font-display text-3xl font-black leading-[.94] md:text-5xl">{item.title}</h3><p className="mt-4 max-w-lg text-sm leading-relaxed opacity-75 md:mt-0">{item.body}</p></div><span className="mt-8 inline-block text-sm font-bold">View case study →</span></Link>)}
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-[1440px] px-5 pb-20 md:px-10 md:pb-28">
+        <div className="grid gap-4 md:grid-cols-2">
+          <Project title="UGC videos" type="Videos for brands" body="Short vertical videos that show how a product fits into real life." href="/ugc" cta="Watch them" />
+          <Project title="Photography" type="Portfolio" body="Hotels, food and drinks, events and nightlife." href="/photography" cta="See the photos" />
         </div>
       </section>
 
@@ -87,8 +92,8 @@ export default function WorkWithMePage() {
   );
 }
 
-function Project({ title, type, body, href, external = false, dark = false }: { title: string; type: string; body: string; href: string; external?: boolean; dark?: boolean }) {
-  const content = <><div className="flex items-start justify-between gap-4"><span className={`text-[10px] font-extrabold uppercase tracking-[.16em] ${dark ? "text-white/60" : "text-blue"}`}>{type}</span><span className="arrow text-2xl">↗</span></div><h3 className="mt-12 font-display text-3xl font-black tracking-[-.04em] md:text-4xl">{title}</h3><p className={`mt-4 max-w-xl text-sm leading-relaxed ${dark ? "text-white/75" : "text-ink-muted"}`}>{body}</p><span className={`mt-7 inline-block text-sm font-bold ${dark ? "text-white" : "text-blue"}`}>Visit project →</span></>;
-  const classes = `work-card ${dark ? "border-white/40 bg-white/10 text-white hover:bg-white/15" : ""} rounded-[20px] p-7 md:p-9`;
+function Project({ title, type, body, href, external = false, dark = false, cta = "Visit project" }: { title: string; type: string; body: string; href: string; external?: boolean; dark?: boolean; cta?: string }) {
+  const content = <><div className="flex items-start justify-between gap-4"><span className={`text-[10px] font-extrabold uppercase tracking-[.16em] ${dark ? "text-white/60" : "text-blue"}`}>{type}</span><span className="arrow text-2xl">↗</span></div><h3 className="mt-12 font-display text-3xl font-black tracking-[-.04em] md:text-4xl">{title}</h3><p className={`mt-4 max-w-xl text-sm leading-relaxed ${dark ? "text-white/75" : "text-ink-muted"}`}>{body}</p><span className={`mt-7 inline-block text-sm font-bold ${dark ? "text-white" : "text-blue"}`}>{cta} →</span></>;
+  const classes = `work-card ${dark ? "border-white/40 bg-white/10 text-white hover:bg-white/15" : "text-ink"} rounded-[20px] p-7 md:p-9`;
   return external ? <a href={href} target="_blank" rel="noreferrer" className={classes}>{content}</a> : <Link href={href as any} className={classes}>{content}</Link>;
 }

@@ -8,8 +8,8 @@
   --surface-2: #e9dfd2;
   --ink: #111111;
   --ink-soft: #34312d;
-  --ink-muted: #6e675f;
-  --ink-faint: #91897f;
+  --ink-muted: #5a564f;
+  --ink-faint: #6b665d;
   --rule: #171717;
   --blue: #2f63ff;
   --pink: #f4a8c1;
@@ -163,7 +163,7 @@
   }
 }
 
-.font-display, h1, h2, h3 { font-family: var(--font-display), sans-serif; font-weight: 700; letter-spacing: -.045em; }
+.font-display, h1, h2, h3 { font-family: var(--font-display), sans-serif; font-weight: 800; letter-spacing: -.045em; }
 .prose-editorial { font-family: var(--font-sans), system-ui, sans-serif; font-size: 17px; line-height: 1.75; color: var(--ink-soft); }
 .prose-editorial > * + * { margin-top: 1.6em; }
 .prose-editorial h2 { font-family: var(--font-display), sans-serif; font-weight: 800; font-size: clamp(1.8rem, 3vw, 2.8rem); line-height: 1; color: var(--ink); margin-top: 2.4em; }
