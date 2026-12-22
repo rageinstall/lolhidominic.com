@@ -94,6 +94,6 @@ export default function WorkWithMePage() {
 
 function Project({ title, type, body, href, external = false, dark = false, cta = "Visit project" }: { title: string; type: string; body: string; href: string; external?: boolean; dark?: boolean; cta?: string }) {
   const content = <><div className="flex items-start justify-between gap-4"><span className={`text-[10px] font-extrabold uppercase tracking-[.16em] ${dark ? "text-white/60" : "text-blue"}`}>{type}</span><span className="arrow text-2xl">↗</span></div><h3 className="mt-12 font-display text-3xl font-black tracking-[-.04em] md:text-4xl">{title}</h3><p className={`mt-4 max-w-xl text-sm leading-relaxed ${dark ? "text-white/75" : "text-ink-muted"}`}>{body}</p><span className={`mt-7 inline-block text-sm font-bold ${dark ? "text-white" : "text-blue"}`}>{cta} →</span></>;
-  const classes = `work-card ${dark ? "border-white/40 bg-white/10 text-white hover:bg-white/15" : ""} rounded-[20px] p-7 md:p-9`;
+  const classes = `work-card ${dark ? "border-white/40 bg-white/10 text-white hover:bg-white/15" : "text-ink"} rounded-[20px] p-7 md:p-9`;
   return external ? <a href={href} target="_blank" rel="noreferrer" className={classes}>{content}</a> : <Link href={href as any} className={classes}>{content}</Link>;
 }
