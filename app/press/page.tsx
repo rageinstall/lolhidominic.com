@@ -67,6 +67,13 @@ const pressLinks = [
     href: "https://lasvegaspride.org/2025/11/04/dominic-perignon/",
   },
   {
+    outlet: "Nurx",
+    date: "February 2021",
+    title: "What Your Trans Friend Wishes You Knew",
+    detail: "A first-person piece for the Nurx blog.",
+    href: "https://www.nurx.com/blog/what-your-trans-friend-wishes-you-knew/",
+  },
+  {
     outlet: "Spectrum South",
     date: "September 2018",
     title: "Transouthern Youth",
