@@ -14,8 +14,8 @@ type BlogCardProps = {
 const accentByCategory: Record<string, string> = {
   "Media Literacy":   "text-blue",
   "Internet Culture": "text-blue",
-  "Trans Life":        "text-pink",
-  "Travel & Safety":   "text-pink",
+  "Trans Life":        "text-red",
+  "Travel & Safety":   "text-red",
   "Representation":    "text-blue",
 };
 const dotByCategory: Record<string, string> = {

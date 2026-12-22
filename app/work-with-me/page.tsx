@@ -18,7 +18,7 @@ const studioServices = [
 
 const platforms = [
   { title: "LolHiDominic", type: "Creator platform", body: "My personal media platform: video, culture, travel, trans life, humor, and stories that matter.", href: "https://instagram.com/lolhidominic", external: true },
-  { title: "T-Time", type: "Community", body: "A transgender and allies community built around connection, education, kindness, privacy, and safety.", href: "https://www.ttimemedia.org", external: true },
+  { title: "T-Time Media", type: "My company", body: "Original series, apps, and production work. Home of T-Time Series, about trans men and transmasculine people.", href: "https://www.ttimemedia.org", external: true },
 ];
 
 const partnerships = [
@@ -58,11 +58,11 @@ export default function WorkWithMePage() {
       <section id="platforms" className="border-y border-black/15 bg-blue px-5 py-20 text-white md:px-10 md:py-28">
         <div className="mx-auto max-w-[1440px]">
           <div className="grid gap-8 lg:grid-cols-[.7fr_1.3fr]">
-            <div><p className="mb-4 text-[10px] font-extrabold uppercase tracking-[.16em] text-white/70">02 · Owned</p><div className="font-display text-[clamp(5rem,10vw,9rem)] font-black leading-[.75] tracking-[-.07em]">02</div></div>
-            <div><h2 className="font-display text-5xl font-black tracking-[-.055em] md:text-8xl">My platforms.</h2><p className="mt-6 max-w-3xl text-lg leading-relaxed text-white/80">These are mine. They belong to the T-Time Media ecosystem and should never be confused with the brands I collaborate with.</p></div>
+            <div><p className="mb-4 text-[10px] font-extrabold uppercase tracking-[.16em] text-white">02 · Owned</p><div className="font-display text-[clamp(5rem,10vw,9rem)] font-black leading-[.75] tracking-[-.07em]">02</div></div>
+            <div><h2 className="font-display text-5xl font-black tracking-[-.055em] md:text-8xl">My platforms.</h2><p className="mt-6 max-w-3xl text-lg leading-relaxed text-white">These are mine. They belong to the T-Time Media ecosystem and should never be confused with the brands I collaborate with.</p></div>
           </div>
           <div className="mt-14 grid gap-4 md:grid-cols-2">
-            {platforms.map((item) => <Project key={item.title} {...item} dark />)}
+            {platforms.map((item) => <Project key={item.title} {...item} />)}
           </div>
         </div>
       </section>
