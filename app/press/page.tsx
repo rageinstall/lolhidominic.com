@@ -5,11 +5,11 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Press & Media",
   description:
-    "Book Dominic Anthony Pérignon for expert commentary and interviews. LolHiDominic brings clear perspective, sourced analysis, and a direct voice.",
+    "Book Dominic Anthony Pérignon, transgender content creator, for expert commentary and interviews. LolHiDominic brings clear perspective, sourced analysis, and a direct voice.",
   openGraph: {
     title: `Press & Media | ${site.shortName}`,
     description:
-      "Book Dominic for expert commentary and interviews. LolHiDominic brings clear perspective and direct storytelling.",
+      "Book Dominic, transgender content creator, for expert commentary and interviews. LolHiDominic brings clear perspective and direct storytelling.",
     url: `${site.url}/press`,
     type: "website",
   },

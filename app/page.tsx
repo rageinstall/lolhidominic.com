@@ -3,9 +3,9 @@ import Link from "next/link";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Creator · Storyteller · Los Angeles",
+  title: "Transgender Content Creator · Storyteller · Los Angeles",
   description: site.description,
-  openGraph: { title: `${site.name}: Creator · Storyteller · Los Angeles`, description: site.description, url: site.url, type: "website" },
+  openGraph: { title: `${site.name}: Transgender Content Creator · Storyteller · Los Angeles`, description: site.description, url: site.url, type: "website" },
   alternates: { canonical: "/" },
 };
 
@@ -38,7 +38,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <div className="marquee"><div className="marquee-track">{[1,2].map((copy) => <div className="flex" key={copy}><span className="marquee-item">video</span><span className="marquee-item">storytelling</span><span className="marquee-item">transmasculine representation</span><span className="marquee-item">brand partnerships</span><span className="marquee-item">community</span><span className="marquee-item">los angeles</span></div>)}</div></div>
+      <div className="marquee"><div className="marquee-track">{[1,2].map((copy) => <div className="flex" key={copy}><span className="marquee-item">video</span><span className="marquee-item">storytelling</span><span className="marquee-item">transgender creator</span><span className="marquee-item">transmasculine representation</span><span className="marquee-item">brand partnerships</span><span className="marquee-item">community</span><span className="marquee-item">los angeles</span></div>)}</div></div>
 
       <section className="mx-auto max-w-[1440px] px-5 py-20 md:px-10 md:py-28">
         <div className="grid gap-10 lg:grid-cols-[.7fr_1.3fr]">
