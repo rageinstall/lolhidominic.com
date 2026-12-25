@@ -4,7 +4,7 @@ import "./globals.css";
 import SkipNav from "@/components/SkipNav";
 import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
-import { site } from "@/lib/site";
+import { site, socials } from "@/lib/site";
 
 const sans = Bricolage_Grotesque({
   subsets: ["latin"],
@@ -38,10 +38,34 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: site.name,
+  alternateName: site.shortName,
+  url: site.url,
+  jobTitle: "Transgender Content Creator & Storyteller",
+  description: site.description,
+  worksFor: { "@type": "Organization", name: site.org, url: "https://www.ttimemedia.org" },
+  knowsAbout: [
+    "Transgender representation",
+    "Transmasculine representation",
+    "Trans life",
+    "LGBTQ+ media",
+    "Internet culture",
+  ],
+  sameAs: socials.map((s) => s.href),
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${sans.variable} ${display.variable}`}>
       <body>
+        <script
+          type="application/ld+json"
+          // eslint-disable-next-line react/no-danger
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
         <SkipNav />
         <NavBar />
         <main id="main" tabIndex={-1}>

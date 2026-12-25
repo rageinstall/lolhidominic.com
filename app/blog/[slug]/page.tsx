@@ -51,8 +51,26 @@ export default async function PostPage({ params }: Params) {
     .filter((p) => p.slug !== post.slug && p.category === post.category)
     .slice(0, 3);
 
+  const articleJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: post.title,
+    description: post.excerpt,
+    image: `${site.url}${post.cover}`,
+    datePublished: post.date,
+    author: { "@type": "Person", name: site.name, url: site.url },
+    publisher: { "@type": "Organization", name: site.org },
+    mainEntityOfPage: `${site.url}/blog/${post.slug}`,
+    articleSection: post.category,
+  };
+
   return (
     <article>
+      <script
+        type="application/ld+json"
+        // eslint-disable-next-line react/no-danger
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+      />
       {/* Article header */}
       <header className="mx-auto max-w-3xl px-5 pb-10 pt-16 md:px-8 md:pt-24">
         <Link href="/blog" className="font-display text-sm font-semibold text-blue hover:underline">
