@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { Bricolage_Grotesque } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import Script from "next/script";
 import "./globals.css";
 import SkipNav from "@/components/SkipNav";
 import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
-import { site } from "@/lib/site";
+import { site, socials } from "@/lib/site";
 
 const sans = Bricolage_Grotesque({
   subsets: ["latin"],
@@ -39,10 +40,51 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: site.name,
+  alternateName: site.shortName,
+  url: site.url,
+  jobTitle: "Transgender Content Creator & Storyteller",
+  description: site.description,
+  worksFor: { "@type": "Organization", name: site.org, url: "https://www.ttimemedia.org" },
+  knowsAbout: [
+    "Transgender representation",
+    "Transmasculine representation",
+    "Trans life",
+    "LGBTQ+ media",
+    "Internet culture",
+  ],
+  sameAs: socials.map((s) => s.href),
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${sans.variable} ${display.variable}`}>
+      <head>
+        <Script id="gtm" strategy="afterInteractive">
+          {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+          new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+          'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+          })(window,document,'script','dataLayer','GTM-52ZR86V2');`}
+        </Script>
+      </head>
       <body>
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-52ZR86V2"
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
+        <script
+          type="application/ld+json"
+          // eslint-disable-next-line react/no-danger
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
         <SkipNav />
         <NavBar />
         <main id="main" tabIndex={-1}>

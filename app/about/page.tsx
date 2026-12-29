@@ -4,10 +4,10 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "The story behind Dominic Pérignon, creator and storyteller based in Los Angeles.",
+  description: "The story behind Dominic Pérignon, a transgender content creator and storyteller based in Los Angeles.",
   openGraph: {
     title: `About | ${site.shortName}`,
-    description: "The story behind Dominic Pérignon, creator and storyteller.",
+    description: "The story behind Dominic Pérignon, transgender content creator and storyteller.",
     url: `${site.url}/about`,
     type: "profile",
   },

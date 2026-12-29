@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { site } from "@/lib/site";
+import { site, socials } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Work",
@@ -17,8 +17,13 @@ const studioServices = [
 ];
 
 const platforms = [
-  { title: "LolHiDominic", type: "Creator platform", body: "My personal media platform: video, culture, travel, trans life, humor, and stories that matter.", href: "https://instagram.com/lolhidominic", external: true },
   { title: "T-Time Media", type: "My company", body: "Original series, apps, and production work. Home of T-Time Series, about trans men and transmasculine people.", href: "https://www.ttimemedia.org", external: true },
+];
+
+const channels = [
+  ...socials,
+  { label: "Twitch", href: "https://www.twitch.tv/lolhidominic" },
+  { label: "Snapchat", href: "https://snapchat.com/t/DaGedjjf" },
 ];
 
 const partnerships = [
@@ -27,6 +32,7 @@ const partnerships = [
   { title: "Portland Pride 2024", type: "Destination campaign", body: "A Pride trip turned into a city story about queer community, local culture, and lived experience.", href: "/work/portland-pride" },
   { title: "POIZON", type: "Brand campaign", body: "Fashion, sneaker, and giveaway content built around personal style and audience participation.", href: "/work/poizon" },
   { title: "ThreadBeast", type: "Brand partnership · 2022 → 2025", body: "Unboxings, fits, and a trip to their warehouse. Streetwear on me, not a mannequin.", href: "/work/threadbeast" },
+  { title: "Nurx", type: "Paid blog feature · 2021", body: "A first-person piece on their blog: what your trans friend wishes you knew.", href: "https://www.nurx.com/blog/what-your-trans-friend-wishes-you-knew/", external: true, cta: "Read it on Nurx" },
 ];
 
 export default function WorkWithMePage() {
@@ -62,6 +68,14 @@ export default function WorkWithMePage() {
             <div><h2 className="font-display text-5xl font-black tracking-[-.055em] md:text-8xl">My platforms.</h2><p className="mt-6 max-w-3xl text-lg leading-relaxed text-white">These are mine. They belong to the T-Time Media ecosystem and should never be confused with the brands I collaborate with.</p></div>
           </div>
           <div className="mt-14 grid gap-4 md:grid-cols-2">
+            <div className="work-card rounded-[20px] p-7 text-ink md:p-9">
+              <span className="text-[10px] font-extrabold uppercase tracking-[.16em] text-blue">Creator platforms</span>
+              <h3 className="mt-12 font-display text-3xl font-black tracking-[-.04em] md:text-4xl">LolHiDominic</h3>
+              <p className="mt-4 max-w-xl text-sm leading-relaxed text-ink-muted">Video, culture, travel, trans life, humor, and stories that matter. Pick where you want to watch.</p>
+              <ul className="mt-7 flex flex-wrap gap-2">
+                {channels.map((c) => <li key={c.label}><a href={c.href} target="_blank" rel="noreferrer" className="inline-block rounded-full border-[1.5px] border-ink px-4 py-2.5 text-sm font-bold text-ink transition-colors hover:bg-pink">{c.label} ↗</a></li>)}
+              </ul>
+            </div>
             {platforms.map((item) => <Project key={item.title} {...item} />)}
           </div>
         </div>
@@ -74,7 +88,7 @@ export default function WorkWithMePage() {
             <h2 className="font-display text-5xl font-black tracking-[-.055em] md:text-8xl">Brand partnerships.</h2>
             <p className="mt-6 max-w-3xl text-lg leading-relaxed text-ink-muted">Campaigns, destinations, organizations, and collaborations. These are external partnerships, separate from the platforms I own.</p>
             <div className="mt-12 grid gap-4">
-              {partnerships.map((item) => <Link key={item.title} href={item.href as any} className={`work-card group block p-7 md:p-9 ${item.featured ? "bg-pink" : ""}`}><div className="flex items-start justify-between gap-6"><span className="text-[10px] font-extrabold uppercase tracking-[.16em] opacity-65">{item.type}</span><span className="arrow text-2xl">↗</span></div><div className="mt-16 md:flex md:items-end md:justify-between md:gap-10"><h3 className="max-w-2xl font-display text-3xl font-black leading-[.94] md:text-5xl">{item.title}</h3><p className="mt-4 max-w-lg text-sm leading-relaxed opacity-75 md:mt-0">{item.body}</p></div><span className="mt-8 inline-block text-sm font-bold">View case study →</span></Link>)}
+              {partnerships.map((item) => <Link key={item.title} href={item.href as any} {...(item.external ? { target: "_blank", rel: "noreferrer" } : {})} className={`work-card group block p-7 md:p-9 ${item.featured ? "bg-pink" : ""}`}><div className="flex items-start justify-between gap-6"><span className="text-[10px] font-extrabold uppercase tracking-[.16em] opacity-65">{item.type}</span><span className="arrow text-2xl">↗</span></div><div className="mt-16 md:flex md:items-end md:justify-between md:gap-10"><h3 className="max-w-2xl font-display text-3xl font-black leading-[.94] md:text-5xl">{item.title}</h3><p className="mt-4 max-w-lg text-sm leading-relaxed opacity-75 md:mt-0">{item.body}</p></div><span className="mt-8 inline-block text-sm font-bold">{item.cta ?? "View case study"} →</span></Link>)}
             </div>
           </div>
         </div>

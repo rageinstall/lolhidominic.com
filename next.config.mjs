@@ -8,6 +8,7 @@ const nextConfig = {
     return [
       { source: "/t-time-media", destination: "https://www.ttimemedia.org", permanent: false },
       { source: "/portfolio", destination: "/photography", permanent: false },
+      { source: "/blog/both-sides-trans-coverage", destination: "/blog", permanent: false },
     ];
   },
 };
