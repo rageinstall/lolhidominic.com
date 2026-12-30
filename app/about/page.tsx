@@ -23,7 +23,7 @@ export default function AboutPage() {
         <p className="eyebrow mb-5">About Dominic</p>
         <h1 className="max-w-6xl font-display text-[clamp(2.6rem,6vw,4.5rem)] font-black leading-[0.88] tracking-[-0.055em]">
           I started creating<br />
-          <span className="text-blue">to find more people like me.</span>
+          <span className="text-blue">because something was missing.</span>
         </h1>
       </section>
 
