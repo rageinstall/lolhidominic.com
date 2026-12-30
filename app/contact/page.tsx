@@ -19,7 +19,7 @@ export default function ContactPage() {
     <div className="bg-bg text-ink">
       <section className="mx-auto max-w-[1320px] px-6 pb-20 pt-16 md:px-8 md:pb-28 md:pt-24">
         <p className="eyebrow mb-5">Contact · T-Time Media LLC</p>
-        <h1 className="max-w-5xl font-display text-[clamp(2.8rem,6.5vw,5.25rem)] font-black leading-[0.86] tracking-[-0.06em]">Have something<br /><span className="text-blue">in mind?</span></h1>
+        <h1 className="max-w-5xl font-display text-[clamp(2.6rem,6vw,4.5rem)] font-black leading-[0.86] tracking-[-0.06em]">Have something<br /><span className="text-blue">in mind?</span></h1>
         <p className="mt-8 max-w-2xl text-xl leading-relaxed text-ink-muted md:text-2xl">Brand partnerships, creative projects, collaborations, press, or just saying hi. Start here.</p>
       </section>
 

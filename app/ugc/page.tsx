@@ -21,7 +21,7 @@ export default function UgcPage() {
     <div className="bg-bg text-ink">
       <section className="mx-auto max-w-[1320px] px-5 pb-12 pt-14 md:px-10 md:pt-20">
         <p className="eyebrow mb-5">UGC</p>
-        <h1 className="font-display text-[clamp(2.6rem,6.5vw,5.25rem)] font-black leading-[.86] tracking-[-.06em]">Videos<br /><span className="text-blue">for brands.</span></h1>
+        <h1 className="font-display text-[clamp(2.6rem,6vw,4.5rem)] font-black leading-[.86] tracking-[-.06em]">Videos<br /><span className="text-blue">for brands.</span></h1>
         <p className="mt-8 max-w-xl text-xl leading-relaxed">I make short, honest videos that show how a product fits into real life.</p>
       </section>
       <section className="mx-auto max-w-[1320px] px-5 pb-20 md:px-10 md:pb-28">

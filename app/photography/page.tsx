@@ -21,7 +21,7 @@ export default function PhotographyPage() {
     <div className="bg-bg text-ink">
       <section className="mx-auto max-w-[1440px] px-5 pb-10 pt-14 md:px-10 md:pt-20">
         <p className="eyebrow mb-5">Portfolio · Los Angeles</p>
-        <h1 className="font-display text-[clamp(2.4rem,6.5vw,5.25rem)] font-black leading-[.86] tracking-[-.06em]">Photography.</h1>
+        <h1 className="font-display text-[clamp(2.4rem,6vw,4.5rem)] font-black leading-[.86] tracking-[-.06em]">Photography.</h1>
         <p className="mt-6 max-w-xl text-xl leading-relaxed">Hotels, food and drinks, events and nightlife. All shot by me.</p>
         <nav aria-label="Photo sections" className="mt-8 flex flex-wrap gap-2">{sections.map((s) => <a key={s.id} href={`#${s.id}`} className="tag">{s.title}</a>)}</nav>
       </section>

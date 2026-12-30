@@ -13,7 +13,7 @@ export default function NotFound() {
   return (
     <div className="mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-28">
       <p className="eyebrow mb-4">Page not found</p>
-      <h1 className="max-w-[14ch] font-display text-display-lg font-black text-balance">
+      <h1 className="max-w-[14ch] font-display text-display-md font-black text-balance">
         That link has left the chat.
       </h1>
       <p className="mt-6 max-w-prose text-lg leading-relaxed text-ink-soft">
