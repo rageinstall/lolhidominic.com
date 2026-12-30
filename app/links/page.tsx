@@ -44,7 +44,7 @@ function Row({ name, note, href, tag, tone = "bg-surface" }: Item) {
 export default function LinksPage() {
   return (
     <div className="mx-auto max-w-[480px] px-5 pb-20 pt-12 text-ink">
-      <h1 className="text-center font-display text-5xl font-black tracking-[-.05em]">lolhi<span className="text-blue">dominic</span></h1>
+      <h1 className="text-center font-display text-4xl font-black tracking-[-.05em]">lolhi<span className="text-blue">dominic</span></h1>
       <p className="mx-auto mt-4 max-w-[34ch] text-center">{description}</p>
       <div className="mt-8 flex flex-col gap-3">{top.map((i) => <Row key={i.name} {...i} />)}</div>
       {groups.map((g) => (

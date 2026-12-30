@@ -27,14 +27,14 @@ export default function ThreadBeastPage() {
       <section className="mx-auto max-w-[1320px] px-6 pb-20 pt-16 md:px-8 md:pb-28 md:pt-24">
         <Link href="/work-with-me" className="eyebrow inline-block text-ink-muted transition hover:text-blue">← Back to work</Link>
         <p className="eyebrow mb-5 mt-12">Brand partnership · ThreadBeast</p>
-        <h1 className="max-w-5xl font-display text-[clamp(3.2rem,10vw,8.5rem)] font-black leading-[0.86] tracking-[-0.06em]">Streetwear,<br /><span className="text-blue">one box</span><br />at a time.</h1>
+        <h1 className="max-w-5xl font-display text-[clamp(2.6rem,6.5vw,5.5rem)] font-black leading-[0.86] tracking-[-0.06em]">Streetwear,<br /><span className="text-blue">one box</span><br />at a time.</h1>
         <p className="mt-8 max-w-2xl text-xl leading-relaxed text-ink-muted md:text-2xl">I opened my first ThreadBeast box on camera in June 2022. In 2025 we were still working together.</p>
       </section>
       <div className="mx-auto max-w-[1320px] px-6 md:px-8"><div className="rule" /></div>
 
       <section className="mx-auto max-w-[1320px] px-6 py-20 md:px-8 md:py-28">
         <div className="grid gap-12 lg:grid-cols-[0.7fr_1.3fr]">
-          <div><p className="eyebrow mb-4">The partnership</p><h2 className="font-display text-4xl font-black tracking-tight md:text-6xl">It started with one box.</h2></div>
+          <div><p className="eyebrow mb-4">The partnership</p><h2 className="font-display text-3xl font-black tracking-tight md:text-4xl">It started with one box.</h2></div>
           <div className="max-w-3xl space-y-6 text-lg leading-relaxed text-ink-muted">
             <p>ThreadBeast sends you a box of streetwear every month, picked for your style. You tell them what you like and your sizes, and they do the shopping.</p>
             <p>I filmed the first one and it kept going from there. More boxes. More fits. A visit to their warehouse in March 2023. My own discount code in 2025.</p>
@@ -66,7 +66,7 @@ export default function ThreadBeastPage() {
       <section className="mx-auto max-w-[1320px] px-6 py-20 md:px-8 md:py-28">
         <p className="eyebrow mb-8">The numbers</p>
         <div className="grid gap-px overflow-hidden rounded-2xl border border-black/10 bg-black/10 md:grid-cols-2">
-          {numbers.map(([value, label, href]) => <PostLink key={value} href={href} label="Watch the reel" className="bg-bg p-8 md:p-10"><p className="font-display text-5xl font-black tracking-tight md:text-7xl">{value}</p><p className="mt-3 max-w-md text-sm uppercase tracking-[0.12em] text-ink-faint">{label}</p></PostLink>)}
+          {numbers.map(([value, label, href]) => <PostLink key={value} href={href} label="Watch the reel" className="bg-bg p-8 md:p-10"><p className="font-display text-4xl font-black tracking-tight md:text-5xl">{value}</p><p className="mt-3 max-w-md text-sm uppercase tracking-[0.12em] text-ink-faint">{label}</p></PostLink>)}
         </div>
         <p className="mt-6 max-w-2xl text-sm leading-relaxed text-ink-faint">Instagram only. Four reels, June 2022 to February 2025.</p>
       </section>
@@ -74,7 +74,7 @@ export default function ThreadBeastPage() {
       <section className="bg-blue px-6 py-20 text-bg md:px-8 md:py-28">
         <div className="mx-auto max-w-[1320px]">
           <p className="mb-4 font-mono text-[11px] font-bold uppercase tracking-[0.24em]">Why it worked</p>
-          <h2 className="max-w-4xl font-display text-5xl font-black leading-none md:text-7xl">You’re seeing it on me, not a mannequin.</h2>
+          <h2 className="max-w-4xl font-display text-4xl font-black leading-none md:text-5xl">You’re seeing it on me, not a mannequin.</h2>
           <p className="mt-7 max-w-2xl text-lg leading-relaxed">Box shows up. I open it. I put it on. You see exactly what you’d get and how it looks on a real person. No big speech needed.</p>
           <Link href="/contact" className="mt-8 inline-flex rounded-full bg-bg px-7 py-4 text-sm font-bold text-ink transition hover:bg-ink hover:text-bg">Work with me →</Link>
         </div>
