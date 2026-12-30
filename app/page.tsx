@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/lib/site";
 
@@ -26,10 +27,22 @@ export default function HomePage() {
   return (
     <div className="bg-bg text-ink">
       <section className="mx-auto max-w-[1440px] px-5 pb-16 pt-14 md:px-10 md:pb-24 md:pt-20">
-        <div className="grid gap-10 lg:grid-cols-[1.15fr_.85fr] lg:items-end">
+        <div className="grid gap-10 lg:grid-cols-[1fr_.6fr_.8fr] lg:items-end">
           <div>
             <p className="eyebrow mb-6">Creator · Storyteller · Los Angeles</p>
             <h1 className="max-w-6xl font-display text-[clamp(5rem,14vw,12rem)] font-black leading-[.76] tracking-[-.075em]">hi, i’m<br /><span className="text-blue">dominic.</span></h1>
+          </div>
+          <div className="relative mx-auto w-full max-w-[260px] lg:max-w-none">
+            <div className="relative aspect-[4/5] -rotate-2">
+              <Image
+                src="/images/dominic-hero-cutout.png"
+                alt="Dominic Pérignon"
+                fill
+                priority
+                sizes="(min-width: 1024px) 28vw, 260px"
+                className="object-contain object-bottom drop-shadow-[8px_10px_0_var(--ink)]"
+              />
+            </div>
           </div>
           <div className="max-w-xl pb-2 lg:pb-4">
             <p className="text-xl leading-relaxed md:text-2xl">I make videos and tell stories that make people feel less alone.</p>
