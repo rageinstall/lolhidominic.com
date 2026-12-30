@@ -5,6 +5,7 @@ import "./globals.css";
 import SkipNav from "@/components/SkipNav";
 import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
+import LoadingScreen from "@/components/LoadingScreen";
 import { site, socials } from "@/lib/site";
 
 const sans = Bricolage_Grotesque({
@@ -84,6 +85,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           // eslint-disable-next-line react/no-danger
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
         />
+        <LoadingScreen />
         <SkipNav />
         <NavBar />
         <main id="main" tabIndex={-1}>
