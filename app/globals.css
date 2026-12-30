@@ -224,8 +224,8 @@
     opacity: 1;
     transform: none;
   }
-  html.intro-pending .hero-step-photo { animation-delay: 3s; }
-  html.intro-pending .hero-step-intro { animation-delay: 3.25s; }
+  html.intro-pending .hero-step-photo { animation-delay: 2.5s; }
+  html.intro-pending .hero-step-intro { animation-delay: 2.75s; }
 }
 
 .font-display, h1, h2, h3 { font-family: var(--font-display), sans-serif; font-weight: 800; letter-spacing: -.045em; }
