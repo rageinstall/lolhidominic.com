@@ -26,7 +26,7 @@ const featured = [
 export default function HomePage() {
   return (
     <div className="bg-bg text-ink">
-      <section className="relative flex min-h-[calc(100svh-77px)] flex-col">
+      <section className="relative flex min-h-[calc(94svh-77px)] flex-col">
         <div className="relative mx-auto flex w-full max-w-[1440px] flex-1 items-center px-5 pb-16 pt-14 md:px-10 md:pb-20 md:pt-20">
           <div className="grid w-full gap-10 lg:grid-cols-[1.15fr_.85fr] lg:items-center">
             <div className="hero-in order-1" style={{ "--d": "0s" } as React.CSSProperties}>
@@ -41,7 +41,7 @@ export default function HomePage() {
             >
               <div className="relative aspect-[4/5] w-full lg:w-[320px] lg:translate-y-[28%]">
                 <div className="absolute -inset-x-[8%] top-[5%] bottom-0 -rotate-3 rounded-[48%_52%_58%_42%/58%_42%_52%_48%] border-[1.5px] border-ink bg-pink shadow-[6px_6px_0_var(--ink)]" />
-                <div className="absolute inset-0 -rotate-3 overflow-hidden rounded-b-[48%]">
+                <div className="absolute inset-0 -rotate-3 overflow-hidden rounded-b-[50%]">
                   <Image
                     src="/images/dominic-hero-cutout.png"
                     alt="Dominic Pérignon"
