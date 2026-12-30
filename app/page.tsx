@@ -41,14 +41,16 @@ export default function HomePage() {
             >
               <div className="relative aspect-[4/5] w-full lg:w-[320px] lg:translate-y-[28%]">
                 <div className="absolute -inset-x-[8%] top-[5%] bottom-0 -rotate-3 rounded-[48%_52%_58%_42%/58%_42%_52%_48%] border-[1.5px] border-ink bg-pink shadow-[6px_6px_0_var(--ink)]" />
-                <Image
-                  src="/images/dominic-hero-cutout.png"
-                  alt="Dominic Pérignon"
-                  fill
-                  priority
-                  sizes="(min-width: 1024px) 320px, 220px"
-                  className="object-contain object-bottom"
-                />
+                <div className="absolute inset-0 -rotate-3 overflow-hidden rounded-b-[48%]">
+                  <Image
+                    src="/images/dominic-hero-cutout.png"
+                    alt="Dominic Pérignon"
+                    fill
+                    priority
+                    sizes="(min-width: 1024px) 320px, 220px"
+                    className="object-contain object-bottom"
+                  />
+                </div>
               </div>
             </div>
 

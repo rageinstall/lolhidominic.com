@@ -50,12 +50,12 @@ export default function WorkWithMePage() {
 
       <section id="studio" className="mx-auto max-w-[1440px] px-5 py-20 md:px-10 md:py-28">
         <div className="grid gap-10 lg:grid-cols-[.65fr_1.35fr]">
-          <div><p className="eyebrow mb-4">01 · Umbrella</p><div className="section-number">01</div><p className="mt-5 max-w-xs text-sm font-bold uppercase tracking-[.08em] text-ink-muted">The business behind the work</p></div>
+          <div><p className="eyebrow mb-4">Umbrella</p><p className="mt-5 max-w-xs text-sm font-bold uppercase tracking-[.08em] text-ink-muted">The business behind the work</p></div>
           <div>
             <div className="flex flex-wrap items-baseline gap-4"><h2 className="font-display text-5xl font-black tracking-[-.055em] md:text-8xl">T-Time Media LLC</h2><span className="tag bg-pink">studio</span></div>
             <p className="mt-7 max-w-3xl text-xl leading-relaxed">T-Time Media LLC is the umbrella for my creative work. It connects the creator platform, independent projects, experiences, and brand collaborations without pretending they are the same thing.</p>
             <div className="mt-12 grid gap-4 sm:grid-cols-2">
-              {studioServices.map(([title, body], i) => <div key={title} className="card p-6"><span className="font-display text-4xl font-black text-blue">0{i + 1}</span><h3 className="mt-7 font-display text-2xl font-black">{title}</h3><p className="mt-3 text-sm leading-relaxed text-ink-muted">{body}</p></div>)}
+              {studioServices.map(([title, body]) => <div key={title} className="card p-6"><h3 className="font-display text-2xl font-black">{title}</h3><p className="mt-3 text-sm leading-relaxed text-ink-muted">{body}</p></div>)}
             </div>
           </div>
         </div>
@@ -64,7 +64,7 @@ export default function WorkWithMePage() {
       <section id="platforms" className="border-y border-black/15 bg-blue px-5 py-20 text-white md:px-10 md:py-28">
         <div className="mx-auto max-w-[1440px]">
           <div className="grid gap-8 lg:grid-cols-[.7fr_1.3fr]">
-            <div><p className="mb-4 text-[10px] font-extrabold uppercase tracking-[.16em] text-white">02 · Owned</p><div className="font-display text-[clamp(5rem,10vw,9rem)] font-black leading-[.75] tracking-[-.07em]">02</div></div>
+            <div><p className="mb-4 text-[10px] font-extrabold uppercase tracking-[.16em] text-white">Owned</p></div>
             <div><h2 className="font-display text-5xl font-black tracking-[-.055em] md:text-8xl">My platforms.</h2><p className="mt-6 max-w-3xl text-lg leading-relaxed text-white">These are mine. They belong to the T-Time Media ecosystem and should never be confused with the brands I collaborate with.</p></div>
           </div>
           <div className="mt-14 grid gap-4 md:grid-cols-2">
@@ -83,7 +83,7 @@ export default function WorkWithMePage() {
 
       <section id="partnerships" className="mx-auto max-w-[1440px] px-5 py-20 md:px-10 md:py-28">
         <div className="grid gap-10 lg:grid-cols-[.65fr_1.35fr]">
-          <div><p className="eyebrow mb-4">03 · Collaborations</p><div className="section-number">03</div><p className="mt-5 max-w-xs text-sm font-bold uppercase tracking-[.08em] text-ink-muted">Work made with other people</p></div>
+          <div><p className="eyebrow mb-4">Collaborations</p><p className="mt-5 max-w-xs text-sm font-bold uppercase tracking-[.08em] text-ink-muted">Work made with other people</p></div>
           <div>
             <h2 className="font-display text-5xl font-black tracking-[-.055em] md:text-8xl">Brand partnerships.</h2>
             <p className="mt-6 max-w-3xl text-lg leading-relaxed text-ink-muted">Campaigns, destinations, organizations, and collaborations. These are external partnerships, separate from the platforms I own.</p>
@@ -101,7 +101,7 @@ export default function WorkWithMePage() {
         </div>
       </section>
 
-      <section className="bg-lime px-5 py-20 md:px-10 md:py-28"><div className="mx-auto max-w-[1440px] grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end"><div><p className="eyebrow mb-5">04 · Let’s make something</p><h2 className="max-w-5xl font-display text-5xl font-black leading-[.86] tracking-[-.06em] md:text-8xl">Bring me the idea. I’ll bring the story.</h2></div><Link href="/contact" className="btn-primary">Start a conversation ↗</Link></div></section>
+      <section className="bg-lime px-5 py-20 md:px-10 md:py-28"><div className="mx-auto max-w-[1440px] grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end"><div><p className="eyebrow mb-5">Let’s make something</p><h2 className="max-w-5xl font-display text-5xl font-black leading-[.86] tracking-[-.06em] md:text-8xl">Bring me the idea. I’ll bring the story.</h2></div><Link href="/contact" className="btn-primary">Start a conversation ↗</Link></div></section>
     </div>
   );
 }
