@@ -12,11 +12,11 @@ export default function LoadingScreen() {
       setMounted(false);
       return;
     }
-    const leave = setTimeout(() => setLeaving(true), 850);
+    const leave = setTimeout(() => setLeaving(true), 3000);
     const cleanup = setTimeout(() => {
       html.classList.remove("intro-pending");
       setMounted(false);
-    }, 1850);
+    }, 4000);
     return () => {
       clearTimeout(leave);
       clearTimeout(cleanup);
