@@ -40,7 +40,7 @@ export default function LinkWithPridePage() {
       <section className="bg-ink text-paper">
         <div className="mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-28">
           <p className="eyebrow mb-6 text-blue">A T-Time Media platform</p>
-          <h1 className="max-w-[18ch] font-display text-display-xl font-black text-balance">
+          <h1 className="max-w-[18ch] font-display text-display-md font-black text-balance">
             Know before you go. Actually know.
           </h1>
           <p className="mt-8 max-w-prose text-xl leading-relaxed text-paper/80">

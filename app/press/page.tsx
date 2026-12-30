@@ -80,7 +80,7 @@ export default function PressPage() {
     <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-24">
       <header className="max-w-3xl">
         <p className="eyebrow mb-4">Press &amp; media</p>
-        <h1 className="font-display text-display-lg font-black text-ink text-balance">
+        <h1 className="font-display text-display-md font-black text-ink text-balance">
           Book Dominic for commentary.
         </h1>
         <p className="mt-6 max-w-prose text-lg leading-relaxed text-ink/70">

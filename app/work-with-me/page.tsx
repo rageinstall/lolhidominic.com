@@ -41,7 +41,7 @@ export default function WorkWithMePage() {
       <section className="mx-auto max-w-[1440px] px-5 pb-16 pt-14 md:px-10 md:pb-24 md:pt-20">
         <p className="eyebrow mb-6">Work · a map of the ecosystem</p>
         <div className="grid gap-10 lg:grid-cols-[1.25fr_.75fr] lg:items-end">
-          <h1 className="font-display text-[clamp(3.2rem,7.5vw,6rem)] font-black leading-[.77] tracking-[-.075em]">What I’ve<br /><span className="text-blue">built.</span></h1>
+          <h1 className="font-display text-[clamp(2.6rem,6vw,4.5rem)] font-black leading-[.77] tracking-[-.075em]">What I’ve<br /><span className="text-blue">built.</span></h1>
           <div className="max-w-xl"><p className="text-xl leading-relaxed md:text-2xl">Not everything here is a partnership. Some things I own. Some things I build. Some things I make with brands.</p><div className="mt-8 flex flex-wrap gap-2"><a href="#studio" className="tag">T-Time Media LLC</a><a href="#platforms" className="tag">My platforms</a><a href="#partnerships" className="tag">Partnerships</a></div></div>
         </div>
       </section>
@@ -52,7 +52,7 @@ export default function WorkWithMePage() {
         <div className="grid gap-10 lg:grid-cols-[.65fr_1.35fr]">
           <div><p className="eyebrow mb-4">Umbrella</p><p className="mt-5 max-w-xs text-sm font-bold uppercase tracking-[.08em] text-ink-muted">The business behind the work</p></div>
           <div>
-            <div className="flex flex-wrap items-baseline gap-4"><h2 className="font-display text-4xl font-black tracking-[-.055em] md:text-6xl">T-Time Media LLC</h2><span className="tag bg-pink">studio</span></div>
+            <div className="flex flex-wrap items-baseline gap-4"><h2 className="font-display text-3xl font-black tracking-[-.05em] md:text-5xl">T-Time Media LLC</h2><span className="tag bg-pink">studio</span></div>
             <p className="mt-7 max-w-3xl text-xl leading-relaxed">T-Time Media LLC is the umbrella for my creative work. It connects the creator platform, independent projects, experiences, and brand collaborations without pretending they are the same thing.</p>
             <div className="mt-12 grid gap-4 sm:grid-cols-2">
               {studioServices.map(([title, body]) => <div key={title} className="card p-6"><h3 className="font-display text-2xl font-black">{title}</h3><p className="mt-3 text-sm leading-relaxed text-ink-muted">{body}</p></div>)}
@@ -65,7 +65,7 @@ export default function WorkWithMePage() {
         <div className="mx-auto max-w-[1440px]">
           <div className="grid gap-8 lg:grid-cols-[.7fr_1.3fr]">
             <div><p className="mb-4 text-[10px] font-extrabold uppercase tracking-[.16em] text-white">Owned</p></div>
-            <div><h2 className="font-display text-4xl font-black tracking-[-.055em] md:text-6xl">My platforms.</h2><p className="mt-6 max-w-3xl text-lg leading-relaxed text-white">These are mine. They belong to the T-Time Media ecosystem and should never be confused with the brands I collaborate with.</p></div>
+            <div><h2 className="font-display text-3xl font-black tracking-[-.05em] md:text-5xl">My platforms.</h2><p className="mt-6 max-w-3xl text-lg leading-relaxed text-white">These are mine. They belong to the T-Time Media ecosystem and should never be confused with the brands I collaborate with.</p></div>
           </div>
           <div className="mt-14 grid gap-4 md:grid-cols-2">
             <div className="work-card rounded-[20px] p-7 text-ink md:p-9">
@@ -85,7 +85,7 @@ export default function WorkWithMePage() {
         <div className="grid gap-10 lg:grid-cols-[.65fr_1.35fr]">
           <div><p className="eyebrow mb-4">Collaborations</p><p className="mt-5 max-w-xs text-sm font-bold uppercase tracking-[.08em] text-ink-muted">Work made with other people</p></div>
           <div>
-            <h2 className="font-display text-4xl font-black tracking-[-.055em] md:text-6xl">Brand partnerships.</h2>
+            <h2 className="font-display text-3xl font-black tracking-[-.05em] md:text-5xl">Brand partnerships.</h2>
             <p className="mt-6 max-w-3xl text-lg leading-relaxed text-ink-muted">Campaigns, destinations, organizations, and collaborations. These are external partnerships, separate from the platforms I own.</p>
             <div className="mt-12 grid gap-4">
               {partnerships.map((item) => <Link key={item.title} href={item.href as any} {...(item.external ? { target: "_blank", rel: "noreferrer" } : {})} className={`work-card group block p-7 md:p-9 ${item.featured ? "bg-pink" : ""}`}><div className="flex items-start justify-between gap-6"><span className="text-[10px] font-extrabold uppercase tracking-[.16em] opacity-65">{item.type}</span><span className="arrow text-2xl">↗</span></div><div className="mt-16 md:flex md:items-end md:justify-between md:gap-10"><h3 className="max-w-2xl font-display text-3xl font-black leading-[.94] md:text-4xl">{item.title}</h3><p className="mt-4 max-w-lg text-sm leading-relaxed opacity-75 md:mt-0">{item.body}</p></div><span className="mt-8 inline-block text-sm font-bold">{item.cta ?? "View case study"} →</span></Link>)}
@@ -101,7 +101,7 @@ export default function WorkWithMePage() {
         </div>
       </section>
 
-      <section className="bg-lime px-5 py-20 md:px-10 md:py-28"><div className="mx-auto max-w-[1440px] grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end"><div><p className="eyebrow mb-5">Let’s make something</p><h2 className="max-w-5xl font-display text-4xl font-black leading-[.86] tracking-[-.06em] md:text-6xl">Bring me the idea. I’ll bring the story.</h2></div><Link href="/contact" className="btn-primary">Start a conversation ↗</Link></div></section>
+      <section className="bg-lime px-5 py-20 md:px-10 md:py-28"><div className="mx-auto max-w-[1440px] grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end"><div><p className="eyebrow mb-5">Let’s make something</p><h2 className="max-w-5xl font-display text-3xl font-black leading-[.9] tracking-[-.055em] md:text-5xl">Bring me the idea. I’ll bring the story.</h2></div><Link href="/contact" className="btn-primary">Start a conversation ↗</Link></div></section>
     </div>
   );
 }
