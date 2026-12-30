@@ -77,7 +77,7 @@ export default async function PostPage({ params }: Params) {
           &larr; All writing
         </Link>
         <p className="eyebrow mb-5 mt-8">{post.category}</p>
-        <h1 className="font-display text-display-lg font-black text-ink text-balance">
+        <h1 className="font-display text-display-md font-black text-ink text-balance">
           {post.title}
         </h1>
         <div className="mt-6 flex flex-wrap items-center gap-3 text-sm text-ink/55">

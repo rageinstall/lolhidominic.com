@@ -5,6 +5,7 @@ import "./globals.css";
 import SkipNav from "@/components/SkipNav";
 import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
+import LoadingScreen from "@/components/LoadingScreen";
 import { site, socials } from "@/lib/site";
 
 const sans = Bricolage_Grotesque({
@@ -62,6 +63,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${sans.variable} ${display.variable}`}>
       <head>
+        <Script id="intro-gate" strategy="beforeInteractive">
+          {`(function(){try{var h=document.documentElement;if(sessionStorage.getItem('introSeen')||window.matchMedia('(prefers-reduced-motion: reduce)').matches){return;}sessionStorage.setItem('introSeen','1');h.classList.add('intro-pending');}catch(e){}})();`}
+        </Script>
         <Script id="gtm" strategy="afterInteractive">
           {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
           new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -84,6 +88,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           // eslint-disable-next-line react/no-danger
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
         />
+        <LoadingScreen />
         <SkipNav />
         <NavBar />
         <main id="main" tabIndex={-1}>

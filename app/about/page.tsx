@@ -21,9 +21,9 @@ export default function AboutPage() {
     <div className="bg-bg text-ink">
       <section className="mx-auto max-w-[1320px] px-6 pb-20 pt-16 md:px-8 md:pb-28 md:pt-24">
         <p className="eyebrow mb-5">About Dominic</p>
-        <h1 className="max-w-6xl font-display text-[clamp(3.5rem,9vw,8rem)] font-black leading-[0.88] tracking-[-0.055em]">
-          I didn’t start creating because I had something to sell.<br />
-          <span className="text-blue">I started because I wanted to see myself.</span>
+        <h1 className="max-w-6xl font-display text-[clamp(2.6rem,6vw,4.5rem)] font-black leading-[0.88] tracking-[-0.055em]">
+          I started creating<br />
+          <span className="text-blue">because something was missing.</span>
         </h1>
       </section>
 
@@ -55,7 +55,7 @@ export default function AboutPage() {
 
       <section className="mx-auto max-w-[1320px] px-6 py-20 md:px-8 md:py-28">
         <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
-          <div><p className="eyebrow mb-4">What I want people to feel</p><h2 className="font-display text-5xl font-black leading-none tracking-tight md:text-7xl">When they leave my work, I want them to feel...</h2></div>
+          <div><p className="eyebrow mb-4">What I want people to feel</p><h2 className="font-display text-4xl font-black leading-none tracking-tight md:text-5xl">When they leave my work, I want them to feel...</h2></div>
           <div className="grid gap-px bg-black/10 sm:grid-cols-3">
             {feelings.map((feeling) => <div key={feeling} className="bg-surface p-8"><p className="font-display text-3xl font-black text-blue">{feeling}</p></div>)}
           </div>
@@ -64,7 +64,7 @@ export default function AboutPage() {
 
       <section className="bg-blue px-6 py-16 text-bg md:px-8 md:py-24">
         <div className="mx-auto flex max-w-[1320px] flex-col justify-between gap-8 md:flex-row md:items-end">
-          <div><p className="mb-3 font-mono text-[11px] font-bold uppercase tracking-[0.24em]">Today</p><h2 className="max-w-3xl font-display text-4xl font-black leading-none md:text-6xl">Creator. Storyteller.</h2></div>
+          <div><p className="mb-3 font-mono text-[11px] font-bold uppercase tracking-[0.24em]">Today</p><h2 className="max-w-3xl font-display text-3xl font-black leading-none md:text-4xl">Creator. Storyteller.</h2></div>
           <Link href="/work-with-me" className="rounded-full bg-bg px-6 py-3 text-sm font-bold text-ink transition hover:bg-white hover:text-bg">See the work →</Link>
         </div>
       </section>

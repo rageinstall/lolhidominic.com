@@ -21,7 +21,7 @@ export default function UgcPage() {
     <div className="bg-bg text-ink">
       <section className="mx-auto max-w-[1320px] px-5 pb-12 pt-14 md:px-10 md:pt-20">
         <p className="eyebrow mb-5">UGC</p>
-        <h1 className="font-display text-[clamp(3.4rem,10vw,8rem)] font-black leading-[.86] tracking-[-.06em]">Videos<br /><span className="text-blue">for brands.</span></h1>
+        <h1 className="font-display text-[clamp(2.6rem,6vw,4.5rem)] font-black leading-[.86] tracking-[-.06em]">Videos<br /><span className="text-blue">for brands.</span></h1>
         <p className="mt-8 max-w-xl text-xl leading-relaxed">I make short, honest videos that show how a product fits into real life.</p>
       </section>
       <section className="mx-auto max-w-[1320px] px-5 pb-20 md:px-10 md:pb-28">
@@ -38,7 +38,7 @@ export default function UgcPage() {
       </section>
       <section className="bg-[#c8ff3d] px-5 py-20 md:px-10">
         <div className="mx-auto max-w-[1320px]">
-          <h2 className="font-display text-5xl font-black leading-[.9] md:text-7xl">Want one for your brand?</h2>
+          <h2 className="font-display text-4xl font-black leading-[.9] md:text-5xl">Want one for your brand?</h2>
           <a href={`mailto:${site.email}?subject=UGC%20video`} className="btn-primary mt-8">Email me ↗</a>
           <p className="mt-4">{site.email}</p>
         </div>

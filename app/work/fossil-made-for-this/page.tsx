@@ -26,7 +26,7 @@ export default function FossilMadeForThisPage() {
       <section className="mx-auto max-w-[1320px] px-6 pb-16 pt-16 md:px-8 md:pb-24 md:pt-24">
         <Link href="/work-with-me" className="eyebrow inline-block text-ink-muted transition hover:text-blue">← Back to work</Link>
         <p className="eyebrow mb-5 mt-12 text-blue">Fossil · February 2024</p>
-        <h1 className="max-w-6xl font-display text-[clamp(3.7rem,10vw,9rem)] font-black leading-[0.84] tracking-[-0.06em]">Made<br /><span className="text-blue">For This.</span></h1>
+        <h1 className="max-w-6xl font-display text-[clamp(2.8rem,6.5vw,5.5rem)] font-black leading-[0.84] tracking-[-0.06em]">Made<br /><span className="text-blue">For This.</span></h1>
         <p className="mt-8 max-w-3xl font-display text-2xl font-semibold leading-tight md:text-4xl">Fossil asked what I was made for. I made a film about it.</p>
         <a href={film} target="_blank" rel="noreferrer" className="btn-primary mt-8">Watch the film ↗</a>
       </section>
@@ -35,7 +35,7 @@ export default function FossilMadeForThisPage() {
 
       <section className="mx-auto max-w-[1320px] px-6 py-20 md:px-8 md:py-28">
         <div className="grid gap-12 lg:grid-cols-[0.7fr_1.3fr]">
-          <div><p className="eyebrow mb-4">The film</p><h2 className="font-display text-4xl font-black tracking-tight md:text-6xl">A watch inside a real life.</h2></div>
+          <div><p className="eyebrow mb-4">The film</p><h2 className="font-display text-3xl font-black tracking-tight md:text-4xl">A watch inside a real life.</h2></div>
           <div className="max-w-3xl space-y-6 text-lg leading-relaxed text-ink-muted">
             <p>This was a T-Time Media production for Fossil’s #MadeForThis campaign. I shared a piece of my heart in it.</p>
             <p>You see me at a table with my laptop, driving, setting up a camera, talking with a friend, and editing late at night. Warm rooms, dark blue nights, and the watch right there with me the whole time.</p>
@@ -56,14 +56,14 @@ export default function FossilMadeForThisPage() {
       <section className="mx-auto max-w-[1320px] px-6 py-20 md:px-8 md:py-28">
         <p className="eyebrow mb-8">The numbers</p>
         <div className="grid gap-px overflow-hidden rounded-2xl border border-black/10 bg-black/10 md:grid-cols-2">
-          {[["48.4K", "views on Instagram"], ["597", "likes"]].map(([value, label]) => <PostLink key={label} href={film} label="Watch the film" className="bg-bg p-8 md:p-10"><p className="font-display text-5xl font-black tracking-tight md:text-7xl">{value}</p><p className="mt-3 text-sm uppercase tracking-[0.12em] text-ink-faint">{label}</p></PostLink>)}
+          {[["48.4K", "views on Instagram"], ["597", "likes"]].map(([value, label]) => <PostLink key={label} href={film} label="Watch the film" className="bg-bg p-8 md:p-10"><p className="font-display text-4xl font-black tracking-tight md:text-5xl">{value}</p><p className="mt-3 text-sm uppercase tracking-[0.12em] text-ink-faint">{label}</p></PostLink>)}
         </div>
       </section>
 
       <section className="bg-blue px-6 py-20 text-bg md:px-8 md:py-28">
         <div className="mx-auto max-w-[1320px]">
           <p className="mb-4 font-mono text-[11px] font-bold uppercase tracking-[0.24em]">Why it worked</p>
-          <h2 className="max-w-4xl font-display text-5xl font-black leading-none md:text-7xl">The watch is in it. The story is mine.</h2>
+          <h2 className="max-w-4xl font-display text-4xl font-black leading-none md:text-5xl">The watch is in it. The story is mine.</h2>
           <p className="mt-7 max-w-2xl text-lg leading-relaxed">Take the watch out and there’s still a story worth watching. That’s how I want every brand video to feel.</p>
           <Link href="/contact" className="mt-8 inline-flex rounded-full bg-bg px-7 py-4 text-sm font-bold text-ink transition hover:bg-ink hover:text-bg">Work with me →</Link>
         </div>
