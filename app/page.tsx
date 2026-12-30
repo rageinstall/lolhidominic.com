@@ -26,38 +26,49 @@ const featured = [
 export default function HomePage() {
   return (
     <div className="bg-bg text-ink">
-      <section className="relative flex min-h-[calc(94svh-77px)] flex-col">
-        <div className="relative mx-auto flex w-full max-w-[1440px] flex-1 items-center px-5 pb-16 pt-14 md:px-10 md:pb-20 md:pt-20">
-          <div className="grid w-full gap-10 lg:grid-cols-[1.15fr_.85fr] lg:items-center">
-            <div className="hero-in order-1" style={{ "--d": "0s" } as React.CSSProperties}>
+      <section className="relative flex min-h-[calc(100svh-77px)] flex-col overflow-hidden">
+        <div className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-1 px-5 pt-14 md:px-10 md:pt-16">
+          <div className="flex w-full max-w-xl flex-col justify-center gap-7 lg:gap-9">
+            <div className="hero-in" style={{ "--d": "0s" } as React.CSSProperties}>
               <p className="eyebrow mb-6">Creator · Storyteller · Los Angeles</p>
-              <h1 className="max-w-6xl font-display text-[clamp(3.2rem,8vw,6.5rem)] font-black leading-[.76] tracking-[-.075em]">hi, i’m<br /><span className="text-blue">dominic.</span></h1>
+              <h1 className="font-display text-[clamp(2.6rem,6.4vw,4.8rem)] font-black leading-[.92] tracking-[-.045em]">hi, i’m <span className="text-blue">dominic.</span></h1>
             </div>
 
-            {/* Photo: in-flow between headline and intro on mobile/tablet; pops up over the marquee on desktop */}
-            <div
-              className="hero-in relative z-10 order-2 mx-auto -mb-10 w-[190px] sm:w-[220px] lg:absolute lg:inset-x-0 lg:bottom-0 lg:order-none lg:mx-0 lg:mb-0 lg:flex lg:w-auto lg:justify-end lg:pr-[6%]"
-              style={{ "--d": ".15s" } as React.CSSProperties}
-            >
-              <div className="relative aspect-[4/5] w-full lg:w-[320px] lg:translate-y-[28%]">
-                <div className="absolute -inset-x-[8%] top-[5%] bottom-0 -rotate-3 rounded-[48%_52%_58%_42%/58%_42%_52%_48%] border-[1.5px] border-ink bg-pink shadow-[6px_6px_0_var(--ink)]" />
-                <div className="absolute inset-0 -rotate-3 overflow-hidden rounded-b-[50%]">
-                  <Image
-                    src="/images/dominic-hero-cutout.png"
-                    alt="Dominic Pérignon"
-                    fill
-                    priority
-                    sizes="(min-width: 1024px) 320px, 220px"
-                    className="object-contain object-bottom"
-                  />
-                </div>
+            {/* Photo: in-flow, centered, on mobile/tablet only — desktop version bleeds off the right edge below */}
+            <div className="hero-in relative mx-auto w-[200px] sm:w-[240px] lg:hidden" style={{ "--d": ".15s" } as React.CSSProperties}>
+              <div className="relative aspect-[4/5] w-full">
+                <Image
+                  src="/images/dominic-hero-cutout.png"
+                  alt="Dominic"
+                  fill
+                  priority
+                  sizes="240px"
+                  className="object-contain object-top [mask-image:linear-gradient(to_bottom,black_80%,transparent_99%)] [-webkit-mask-image:linear-gradient(to_bottom,black_80%,transparent_99%)]"
+                />
               </div>
             </div>
 
-            <div className="hero-in order-3 max-w-xl pb-2 lg:pb-4" style={{ "--d": ".3s" } as React.CSSProperties}>
-              <p className="text-xl leading-relaxed md:text-2xl">I make videos and tell stories that make people feel less alone.</p>
-              <div className="mt-8 flex flex-wrap gap-3"><Link href="/contact" className="btn-primary">Work with me ↗</Link><Link href="/about" className="btn-ghost">My story</Link></div>
+            <div className="hero-in" style={{ "--d": ".3s" } as React.CSSProperties}>
+              <p className="text-lg leading-relaxed md:text-xl">I make videos and tell stories that make people feel less alone.</p>
+              <div className="mt-7 flex flex-wrap gap-3"><Link href="/contact" className="btn-primary">Work with me ↗</Link><Link href="/about" className="btn-ghost">My story</Link></div>
             </div>
+          </div>
+        </div>
+
+        {/* Desktop-only: large photo standing on the banner, bled off the viewport's right edge */}
+        <div
+          className="hero-in pointer-events-none absolute inset-y-0 right-0 z-0 hidden w-[40vw] max-w-[580px] items-end justify-end overflow-hidden lg:flex"
+          style={{ "--d": ".15s" } as React.CSSProperties}
+        >
+          <div className="relative h-[80%] w-full translate-x-[16%]">
+            <Image
+              src="/images/dominic-hero-cutout.png"
+              alt="Dominic"
+              fill
+              priority
+              sizes="580px"
+              className="object-contain object-bottom [mask-image:linear-gradient(to_bottom,black_82%,transparent_99%)] [-webkit-mask-image:linear-gradient(to_bottom,black_82%,transparent_99%)]"
+            />
           </div>
         </div>
 
