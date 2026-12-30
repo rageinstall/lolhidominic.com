@@ -47,7 +47,7 @@ export default function NavBar() {
           ))}
         </ul>
 
-        <Link href="/contact" className="hidden shrink-0 rounded-full border-[1.5px] border-ink bg-pink px-5 py-2.5 font-sans text-[0.8rem] font-bold text-ink transition hover:-translate-y-0.5 hover:bg-lime lg:block">
+        <Link href="/contact" className="hidden shrink-0 rounded-full border-[1.5px] border-ink bg-blue px-5 py-2.5 font-sans text-[0.8rem] font-bold text-bg transition hover:-translate-y-0.5 hover:bg-lime hover:text-ink lg:block">
           Work With Me ↗
         </Link>
 
@@ -70,7 +70,7 @@ export default function NavBar() {
             </li>
           ))}
           <li className="mt-5 pt-2">
-            <Link href="/contact" className="inline-flex w-full items-center justify-center rounded-full border-[1.5px] border-ink bg-pink px-6 py-3.5 font-sans text-sm font-bold text-ink transition hover:bg-lime">
+            <Link href="/contact" className="inline-flex w-full items-center justify-center rounded-full border-[1.5px] border-ink bg-blue px-6 py-3.5 font-sans text-sm font-bold text-bg transition hover:bg-lime hover:text-ink">
               Work With Me ↗
             </Link>
           </li>

@@ -22,7 +22,7 @@ export default function AboutPage() {
       <section className="mx-auto max-w-[1320px] px-6 pb-20 pt-16 md:px-8 md:pb-28 md:pt-24">
         <p className="eyebrow mb-5">About Dominic</p>
         <h1 className="max-w-6xl font-display text-[clamp(2.6rem,6vw,4.5rem)] font-black leading-[0.88] tracking-[-0.055em]">
-          I didn’t start creating because I had something to sell.<br />
+          I didn’t start creating to go viral.<br />
           <span className="text-blue">I started because I wanted to see myself.</span>
         </h1>
       </section>
