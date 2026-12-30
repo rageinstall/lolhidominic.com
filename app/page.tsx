@@ -35,15 +35,15 @@ export default function HomePage() {
             </div>
 
             {/* Photo: in-flow, centered, on mobile/tablet only — desktop version bleeds off the right edge below */}
-            <div className="hero-in hero-step-photo relative mx-auto w-[200px] sm:w-[240px] lg:hidden" style={{ "--d": ".15s" } as React.CSSProperties}>
+            <div className="hero-in hero-step-photo relative mx-auto w-[260px] sm:w-[300px] lg:hidden" style={{ "--d": ".15s" } as React.CSSProperties}>
               <div className="relative aspect-[4/5] w-full">
                 <Image
                   src="/images/dominic-hero-cutout.png"
                   alt="Dominic"
                   fill
                   priority
-                  sizes="240px"
-                  className="object-contain object-top [mask-image:linear-gradient(to_bottom,black_80%,transparent_99%)] [-webkit-mask-image:linear-gradient(to_bottom,black_80%,transparent_99%)]"
+                  sizes="300px"
+                  className="object-contain object-top [mask-image:linear-gradient(to_bottom,black_75%,transparent_97%)] [-webkit-mask-image:linear-gradient(to_bottom,black_75%,transparent_97%)]"
                 />
               </div>
             </div>
