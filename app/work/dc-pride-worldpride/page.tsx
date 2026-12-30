@@ -67,7 +67,7 @@ export default function DcPrideWorldPridePage() {
           </div>
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             <StoryCard href={`${ig}/reel/C8IbvojSFCs/`} image="/images/work/dc-anxiety.jpg" imageAlt="Dominic and his best friend laughing in the crowd at a Pride concert" title="“hi my name is anxiety. (:”" body="Pride can be the best day of your year and still make you nervous. I said that part out loud." />
-            <StoryCard href={`${ig}/reel/C8sSItwyumZ/`} image="/images/work/dc-first-pride.jpg" imageAlt="Dominic holding a trans flag next to his best friend" title="Me and my best friend" body="Our first Capital Pride together. Grateful for the memories and the friends we made." />
+            <StoryCard href={`${ig}/reel/C8sSItwyumZ/`} image="/images/work/dc-first-pride.jpg" imageAlt="Dominic holding a trans flag next to his best friend" title="My best friend and I" body="Our first Capital Pride together. Grateful for the memories and the friends we made." />
           </div>
           <p className="mt-6 text-sm text-ink-faint">2024 photos by @ksubsara.</p>
         </div>
