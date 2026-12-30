@@ -174,11 +174,12 @@
     position: fixed;
     inset: 0;
     z-index: 100;
-    display: flex;
+    display: none;
     align-items: center;
     justify-content: center;
     overflow: hidden;
   }
+  html.intro-pending .intro-overlay { display: flex; }
   .intro-panel {
     position: absolute;
     inset: 0;
@@ -215,6 +216,16 @@
   @media (prefers-reduced-motion: reduce) {
     .intro-overlay { display: none; }
   }
+
+  /* While the intro curtain is up, its own "hi, i'm dominic." stands in for the
+     headline's pop-in; the photo and intro/buttons pop in as the curtain opens. */
+  html.intro-pending .hero-step-headline {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  html.intro-pending .hero-step-photo { animation-delay: .85s; }
+  html.intro-pending .hero-step-intro { animation-delay: 1.1s; }
 }
 
 .font-display, h1, h2, h3 { font-family: var(--font-display), sans-serif; font-weight: 800; letter-spacing: -.045em; }

@@ -63,6 +63,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${sans.variable} ${display.variable}`}>
       <head>
+        <Script id="intro-gate" strategy="beforeInteractive">
+          {`(function(){try{var h=document.documentElement;if(sessionStorage.getItem('introSeen')||window.matchMedia('(prefers-reduced-motion: reduce)').matches){return;}sessionStorage.setItem('introSeen','1');h.classList.add('intro-pending');}catch(e){}})();`}
+        </Script>
         <Script id="gtm" strategy="afterInteractive">
           {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
           new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
